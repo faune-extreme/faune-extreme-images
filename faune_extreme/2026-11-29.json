@@ -1,0 +1,53 @@
+{
+  "serie": "Le saviez-vous ?",
+  "compte": "@faune.extreme",
+  "slides": [
+    {
+      "type": "cover",
+      "titre": "3 animaux qui défient la soif",
+      "sous_titre": "Le n°1 avale 100 litres d'un coup →"
+    },
+    {
+      "type": "fait",
+      "titre": "Le dromadaire boit 100 litres d'un coup",
+      "texte": "Il supporte de perdre jusqu'à 30 % de son poids en eau, une perte mortelle pour la plupart des mammifères. Puis il pourrait avaler plus de 100 litres en une dizaine de minutes !",
+      "photo": "faune_extreme/photos/dromadaire.jpg",
+      "credit": "Photo : no rights reserved / iNaturalist (CC0)",
+      "cadrage": "center"
+    },
+    {
+      "type": "fait",
+      "titre": "Cet oiseau transporte l'eau dans ses plumes",
+      "texte": "Le mâle ganga trempe son ventre dans un point d'eau. Ses plumes spéciales retiennent environ 25 ml d'eau, qu'il rapporte en volant plus de 20 km jusqu'à ses poussins assoiffés.",
+      "photo": "faune_extreme/photos/ganga.jpg",
+      "credit": "Photo : Jan Ebr & Ivana Ebrová / iNaturalist (CC BY)",
+      "cadrage": "center"
+    },
+    {
+      "type": "fait",
+      "titre": "Ce scarabée boit le brouillard",
+      "texte": "Dans le désert du Namib, ce ténébrion fait le poirier face au vent. Le brouillard se condense sur son dos et ruisselle vers sa bouche : jusqu'à 30 % de son poids en une nuit !",
+      "photo": "faune_extreme/photos/tenebrion_namib.jpg",
+      "credit": "Photo : Tom Field / iNaturalist (CC BY)",
+      "cadrage": "center"
+    },
+    {
+      "type": "cta",
+      "titre": "Le plus impressionnant ?",
+      "choix": [
+        "Le dromadaire",
+        "Le ganga",
+        "Le ténébrion du Namib"
+      ],
+      "texte": "Réponds juste avec son numéro 👇",
+      "action": "Abonne-toi : demain, 3 nouveaux animaux"
+    }
+  ],
+  "logo": "faune_extreme/logo.svg",
+  "style": {
+    "fond": "#0E2A1F",
+    "accent": "#FF7A1A",
+    "texte": "#F3EBDD",
+    "texte_doux": "#A9BFB2"
+  }
+}

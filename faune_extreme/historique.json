@@ -288,6 +288,14 @@
         "labre nettoyeur (Labroides dimidiatus)",
         "guêpe poliste (Polistes fuscatus)"
       ]
+    },
+    {
+      "date": "2026-11-29",
+      "animaux": [
+        "dromadaire (Camelus dromedarius)",
+        "ganga namaqua (Pterocles namaqua)",
+        "ténébrion du Namib (Onymacris unguicularis)"
+      ]
     }
   ],
   "reserve": []

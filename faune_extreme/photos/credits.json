@@ -821,5 +821,26 @@
   "attribution": "(c) Adrienne van den Beemt, some rights reserved (CC BY)",
   "licence": "CC BY",
   "credit": "Photo : Adrienne van den Beemt / iNaturalist (CC BY)"
+ },
+ "dromadaire": {
+  "taxon": "Camelus dromedarius",
+  "observation": "https://www.inaturalist.org/observations/65803331",
+  "attribution": "no rights reserved",
+  "licence": "CC0",
+  "credit": "Photo : no rights reserved / iNaturalist (CC0)"
+ },
+ "ganga": {
+  "taxon": "Pterocles namaqua",
+  "observation": "https://www.inaturalist.org/observations/71505556",
+  "attribution": "(c) Jan Ebr &amp; Ivana Ebrová, some rights reserved (CC BY)",
+  "licence": "CC BY",
+  "credit": "Photo : Jan Ebr &amp; Ivana Ebrová / iNaturalist (CC BY)"
+ },
+ "tenebrion_namib": {
+  "taxon": "Onymacris unguicularis",
+  "observation": "https://www.inaturalist.org/observations/290294919",
+  "attribution": "(c) Tom Field, some rights reserved (CC BY)",
+  "licence": "CC BY",
+  "credit": "Photo : Tom Field / iNaturalist (CC BY)"
  }
 }
