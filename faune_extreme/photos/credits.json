@@ -842,5 +842,26 @@
   "attribution": "(c) Tom Field, some rights reserved (CC BY)",
   "licence": "CC BY",
   "credit": "Photo : Tom Field / iNaturalist (CC BY)"
+ },
+ "lamantin": {
+  "taxon": "Trichechus manatus manatus",
+  "observation": "https://www.inaturalist.org/observations/110798971",
+  "attribution": "(c) Robin White, some rights reserved (CC BY)",
+  "licence": "CC BY",
+  "credit": "Photo : Robin White / iNaturalist (CC BY) – Trichechus manatus manatus"
+ },
+ "gecko_casque": {
+  "taxon": "Tarentola chazaliae",
+  "observation": "https://www.inaturalist.org/observations/9470538",
+  "attribution": "(c) Julien Renoult, some rights reserved (CC BY)",
+  "licence": "CC BY",
+  "credit": "Photo : Julien Renoult / iNaturalist (CC BY)"
+ },
+ "machaon": {
+  "taxon": "Papilio machaon",
+  "observation": "https://www.inaturalist.org/observations/203770159",
+  "attribution": "(c) Diego González Dopico, some rights reserved (CC BY)",
+  "licence": "CC BY",
+  "credit": "Photo : Diego González Dopico / iNaturalist (CC BY)"
  }
 }

@@ -1,0 +1,53 @@
+{
+  "serie": "Le saviez-vous ?",
+  "compte": "@faune.extreme",
+  "slides": [
+    {
+      "type": "cover",
+      "titre": "3 animaux aux super-sens",
+      "sous_titre": "Le n°1 sent l'eau avec ses poils →"
+    },
+    {
+      "type": "fait",
+      "titre": "Le lamantin « touche » l'eau à distance",
+      "texte": "Environ 5 300 poils épars couvrent son corps, plus 2 000 sur sa face. Chacun capte les moindres remous de l'eau : il perçoit ce qui bouge autour de lui, même dans l'eau trouble.",
+      "photo": "faune_extreme/photos/lamantin.jpg",
+      "credit": "Photo : Robin White / iNaturalist (CC BY) – Trichechus manatus manatus",
+      "cadrage": "75% center"
+    },
+    {
+      "type": "fait",
+      "titre": "Ce gecko voit en couleurs la nuit",
+      "texte": "Au clair de lune, nous ne voyons plus qu'en gris. Le gecko casqué, lui, distingue encore les couleurs : sa vision des couleurs serait environ 350 fois plus sensible que la nôtre !",
+      "photo": "faune_extreme/photos/gecko_casque.jpg",
+      "credit": "Photo : Julien Renoult / iNaturalist (CC BY)",
+      "cadrage": "center"
+    },
+    {
+      "type": "fait",
+      "titre": "Ce papillon goûte avec ses pattes",
+      "texte": "Avant de pondre, la femelle machaon tambourine sur une feuille avec ses pattes avant. Des capteurs du goût y vérifient que la plante nourrira ses chenilles. Sinon, elle repart !",
+      "photo": "faune_extreme/photos/machaon.jpg",
+      "credit": "Photo : Diego González Dopico / iNaturalist (CC BY)",
+      "cadrage": "center"
+    },
+    {
+      "type": "cta",
+      "titre": "Le plus impressionnant ?",
+      "choix": [
+        "Le lamantin",
+        "Le gecko casqué",
+        "Le machaon"
+      ],
+      "texte": "Réponds juste avec son numéro 👇",
+      "action": "Abonne-toi : demain, 3 nouveaux animaux"
+    }
+  ],
+  "logo": "faune_extreme/logo.svg",
+  "style": {
+    "fond": "#0E2A1F",
+    "accent": "#FF7A1A",
+    "texte": "#F3EBDD",
+    "texte_doux": "#A9BFB2"
+  }
+}
