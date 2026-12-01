@@ -304,6 +304,14 @@
         "gecko casqué (Tarentola chazaliae)",
         "machaon (Papilio machaon)"
       ]
+    },
+    {
+      "date": "2026-12-01",
+      "animaux": [
+        "autruche (Struthio camelus)",
+        "narval (Monodon monoceros)",
+        "puceron du pois (Acyrthosiphon pisum)"
+      ]
     }
   ],
   "reserve": []

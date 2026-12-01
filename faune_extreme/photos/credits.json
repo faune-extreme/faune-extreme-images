@@ -863,5 +863,26 @@
   "attribution": "(c) Diego González Dopico, some rights reserved (CC BY)",
   "licence": "CC BY",
   "credit": "Photo : Diego González Dopico / iNaturalist (CC BY)"
+ },
+ "autruche": {
+  "taxon": "Struthio camelus",
+  "observation": "https://www.inaturalist.org/observations/35215841",
+  "attribution": "(c) Andrew Allen, some rights reserved (CC BY)",
+  "licence": "CC BY",
+  "credit": "Photo : Andrew Allen / iNaturalist (CC BY)"
+ },
+ "narval": {
+  "taxon": "Monodon monoceros",
+  "observation": "https://www.inaturalist.org/taxa/41459",
+  "attribution": "(c) \nпресс-служба ПАО \"Газпром нефть\", some rights reserved (CC BY-SA)",
+  "licence": "CC BY-SA",
+  "credit": "Photo : пресс-служба ПАО \"Газпром нефть\" / iNaturalist (CC BY-SA)"
+ },
+ "puceron": {
+  "taxon": "Acyrthosiphon pisum",
+  "observation": "https://www.inaturalist.org/observations/118224775",
+  "attribution": "(c) Alexis Tinker-Tsavalas, some rights reserved (CC BY)",
+  "licence": "CC BY",
+  "credit": "Photo : Alexis Tinker-Tsavalas / iNaturalist (CC BY)"
  }
 }

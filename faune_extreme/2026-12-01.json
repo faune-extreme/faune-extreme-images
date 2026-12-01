@@ -1,0 +1,53 @@
+{
+  "serie": "Le saviez-vous ?",
+  "compte": "@faune.extreme",
+  "slides": [
+    {
+      "type": "cover",
+      "titre": "3 animaux aux corps hors normes",
+      "sous_titre": "Le n°1 a l'œil plus gros que son cerveau →"
+    },
+    {
+      "type": "fait",
+      "titre": "L'autruche a l'œil plus gros que son cerveau",
+      "texte": "Environ 5 cm de diamètre : ce sont les plus grands yeux de tous les animaux terrestres. Chacun serait même plus volumineux que son cerveau ! Parfait pour repérer un lion de très loin.",
+      "photo": "faune_extreme/photos/autruche.jpg",
+      "credit": "Photo : Andrew Allen / iNaturalist (CC BY)",
+      "cadrage": "55% 30%"
+    },
+    {
+      "type": "fait",
+      "titre": "La « corne » du narval est une dent",
+      "texte": "Elle traverse sa lèvre et peut atteindre près de 3 mètres. Elle contiendrait jusqu'à 10 millions de terminaisons nerveuses, qui lui permettraient de sentir l'eau qui l'entoure !",
+      "photo": "faune_extreme/photos/narval.jpg",
+      "credit": "Photo : Gazprom Neft (service de presse) / iNaturalist (CC BY-SA)",
+      "cadrage": "40% center"
+    },
+    {
+      "type": "fait",
+      "titre": "Le puceron naît… déjà enceint",
+      "texte": "Au printemps, les femelles se reproduisent sans mâle. Dans leur ventre, le bébé porte déjà son propre embryon : trois générations emboîtées, comme des poupées russes !",
+      "photo": "faune_extreme/photos/puceron.jpg",
+      "credit": "Photo : Alexis Tinker-Tsavalas / iNaturalist (CC BY)",
+      "cadrage": "center"
+    },
+    {
+      "type": "cta",
+      "titre": "Le plus impressionnant ?",
+      "choix": [
+        "L'autruche",
+        "Le narval",
+        "Le puceron"
+      ],
+      "texte": "Réponds juste avec son numéro 👇",
+      "action": "Abonne-toi : demain, 3 nouveaux animaux"
+    }
+  ],
+  "logo": "faune_extreme/logo.svg",
+  "style": {
+    "fond": "#0E2A1F",
+    "accent": "#FF7A1A",
+    "texte": "#F3EBDD",
+    "texte_doux": "#A9BFB2"
+  }
+}
