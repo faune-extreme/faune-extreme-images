@@ -884,5 +884,26 @@
   "attribution": "(c) Alexis Tinker-Tsavalas, some rights reserved (CC BY)",
   "licence": "CC BY",
   "credit": "Photo : Alexis Tinker-Tsavalas / iNaturalist (CC BY)"
+ },
+ "orque": {
+  "taxon": "Orcinus orca rectipinnus",
+  "observation": "https://www.inaturalist.org/observations/163442610",
+  "attribution": "no rights reserved",
+  "licence": "CC0",
+  "credit": "Photo : no rights reserved / iNaturalist (CC0) – Orcinus orca rectipinnus"
+ },
+ "araignee_bolas": {
+  "taxon": "Mastophora carpogastra",
+  "observation": "https://www.inaturalist.org/observations/51608028",
+  "attribution": "(c) Renato Brito, some rights reserved (CC BY)",
+  "licence": "CC BY",
+  "credit": "Photo : Renato Brito / iNaturalist (CC BY) – Mastophora carpogastra"
+ },
+ "heron_vert": {
+  "taxon": "Butorides virescens",
+  "observation": "https://www.inaturalist.org/observations/60287207",
+  "attribution": "(c) Jonathan Eisen, some rights reserved (CC BY)",
+  "licence": "CC BY",
+  "credit": "Photo : Jonathan Eisen / iNaturalist (CC BY)"
  }
 }

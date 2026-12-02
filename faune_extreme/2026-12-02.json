@@ -1,0 +1,53 @@
+{
+  "serie": "Le saviez-vous ?",
+  "compte": "@faune.extreme",
+  "slides": [
+    {
+      "type": "cover",
+      "titre": "3 chasseurs aux ruses incroyables",
+      "sous_titre": "Le n°1 fabrique des vagues pour chasser →"
+    },
+    {
+      "type": "fait",
+      "titre": "L'orque fabrique des vagues pour chasser",
+      "texte": "En Antarctique, des groupes d'orques foncent ensemble vers un phoque réfugié sur un bloc de glace. Leur vague synchronisée le fait glisser dans l'eau… directement vers leur gueule !",
+      "photo": "faune_extreme/photos/orque.jpg",
+      "credit": "Photo : no rights reserved / iNaturalist (CC0) – Orcinus orca rectipinnus",
+      "cadrage": "center"
+    },
+    {
+      "type": "fait",
+      "titre": "L'araignée bolas pêche au parfum",
+      "texte": "Pas de toile : elle fait tournoyer un fil terminé par une boule collante, qui imite l'odeur des femelles papillons. Les mâles accourent pour les rejoindre… et restent collés !",
+      "photo": "faune_extreme/photos/araignee_bolas.jpg",
+      "credit": "Photo : Renato Brito / iNaturalist (CC BY) – Mastophora carpogastra",
+      "cadrage": "center"
+    },
+    {
+      "type": "fait",
+      "titre": "Le héron vert pêche à l'appât",
+      "texte": "Il dépose un morceau de pain, un insecte ou une plume à la surface de l'eau, puis attend, immobile. Quand un poisson curieux approche… il le harponne d'un coup de bec !",
+      "photo": "faune_extreme/photos/heron_vert.jpg",
+      "credit": "Photo : Jonathan Eisen / iNaturalist (CC BY)",
+      "cadrage": "center"
+    },
+    {
+      "type": "cta",
+      "titre": "Le plus impressionnant ?",
+      "choix": [
+        "L'orque",
+        "L'araignée bolas",
+        "Le héron vert"
+      ],
+      "texte": "Réponds juste avec son numéro 👇",
+      "action": "Abonne-toi : demain, 3 nouveaux animaux"
+    }
+  ],
+  "logo": "faune_extreme/logo.svg",
+  "style": {
+    "fond": "#0E2A1F",
+    "accent": "#FF7A1A",
+    "texte": "#F3EBDD",
+    "texte_doux": "#A9BFB2"
+  }
+}
