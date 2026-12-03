@@ -905,5 +905,26 @@
   "attribution": "(c) Jonathan Eisen, some rights reserved (CC BY)",
   "licence": "CC BY",
   "credit": "Photo : Jonathan Eisen / iNaturalist (CC BY)"
+ },
+ "wombat": {
+  "taxon": "Vombatus ursinus hirsutus",
+  "observation": "https://www.inaturalist.org/observations/324041192",
+  "attribution": "(c) Dean Hester, some rights reserved (CC BY)",
+  "licence": "CC BY",
+  "credit": "Photo : Dean Hester / iNaturalist (CC BY) – Vombatus ursinus hirsutus"
+ },
+ "menure": {
+  "taxon": "Menura novaehollandiae",
+  "observation": "https://www.inaturalist.org/observations/213903736",
+  "attribution": "(c) Tim, some rights reserved (CC BY)",
+  "licence": "CC BY",
+  "credit": "Photo : Tim / iNaturalist (CC BY)"
+ },
+ "poisson_perroquet": {
+  "taxon": "Chlorurus sordidus",
+  "observation": "https://www.inaturalist.org/observations/95420540",
+  "attribution": "(c) Michal Honskus, some rights reserved (CC BY)",
+  "licence": "CC BY",
+  "credit": "Photo : Michal Honskus / iNaturalist (CC BY)"
  }
 }

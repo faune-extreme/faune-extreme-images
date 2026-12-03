@@ -1,0 +1,53 @@
+{
+  "serie": "Le saviez-vous ?",
+  "compte": "@faune.extreme",
+  "slides": [
+    {
+      "type": "cover",
+      "titre": "3 animaux aux talents complètement fous",
+      "sous_titre": "Le n°1 fait des crottes en cube →"
+    },
+    {
+      "type": "fait",
+      "titre": "Le wombat fait des crottes en cube",
+      "texte": "Ce marsupial australien en produirait jusqu'à 100 par jour. Le secret : les parois de son intestin, plus rigides par endroits, sculptent des angles bien nets.",
+      "photo": "faune_extreme/photos/wombat.jpg",
+      "credit": "Photo : Dean Hester / iNaturalist (CC BY) – Vombatus ursinus hirsutus",
+      "cadrage": "center"
+    },
+    {
+      "type": "fait",
+      "titre": "Le ménure imite une tronçonneuse",
+      "texte": "Cet oiseau australien copie presque tous les sons de la forêt. En captivité, certains ont même imité des tronçonneuses, des perceuses et des alarmes de voiture !",
+      "photo": "faune_extreme/photos/menure.jpg",
+      "credit": "Photo : Tim / iNaturalist (CC BY)",
+      "cadrage": "center"
+    },
+    {
+      "type": "fait",
+      "titre": "Le poisson-perroquet fabrique des plages",
+      "texte": "Il broie le corail avec son bec et rejette un sable blanc très fin. Autour d'une île des Maldives, plus de 85 % du nouveau sable viendrait de lui.",
+      "photo": "faune_extreme/photos/poisson_perroquet.jpg",
+      "credit": "Photo : Michal Honskus / iNaturalist (CC BY)",
+      "cadrage": "center 25%"
+    },
+    {
+      "type": "cta",
+      "titre": "Le plus impressionnant ?",
+      "choix": [
+        "Le wombat",
+        "Le ménure superbe",
+        "Le poisson-perroquet"
+      ],
+      "texte": "Réponds juste avec son numéro 👇",
+      "action": "Abonne-toi : demain, 3 nouveaux animaux"
+    }
+  ],
+  "logo": "faune_extreme/logo.svg",
+  "style": {
+    "fond": "#0E2A1F",
+    "accent": "#FF7A1A",
+    "texte": "#F3EBDD",
+    "texte_doux": "#A9BFB2"
+  }
+}
