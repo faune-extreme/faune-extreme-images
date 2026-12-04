@@ -926,5 +926,26 @@
   "attribution": "(c) Michal Honskus, some rights reserved (CC BY)",
   "licence": "CC BY",
   "credit": "Photo : Michal Honskus / iNaturalist (CC BY)"
+ },
+ "marmotte": {
+  "taxon": "Marmota marmota",
+  "observation": "https://www.inaturalist.org/observations/223075477",
+  "attribution": "(c) Nils, some rights reserved (CC BY)",
+  "licence": "CC BY",
+  "credit": "Photo : Nils / iNaturalist (CC BY)"
+ },
+ "phoque_weddell": {
+  "taxon": "Leptonychotes weddellii",
+  "observation": "https://www.inaturalist.org/observations/9397283",
+  "attribution": "(c) Erasmo Macaya Horta, some rights reserved (CC BY)",
+  "licence": "CC BY",
+  "credit": "Photo : Erasmo Macaya Horta / iNaturalist (CC BY)"
+ },
+ "chenille_arctique": {
+  "taxon": "Gynaephora groenlandica",
+  "observation": "https://www.inaturalist.org/observations/179215119",
+  "attribution": "no rights reserved",
+  "licence": "CC0",
+  "credit": "Photo : no rights reserved / iNaturalist (CC0)"
  }
 }

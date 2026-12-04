@@ -1,0 +1,53 @@
+{
+  "serie": "Le saviez-vous ?",
+  "compte": "@faune.extreme",
+  "slides": [
+    {
+      "type": "cover",
+      "titre": "3 animaux qui défient l'hiver",
+      "sous_titre": "Le n°3 gèle… puis revit →"
+    },
+    {
+      "type": "fait",
+      "titre": "La marmotte ralentit son cœur",
+      "texte": "Pendant près de six mois d'hibernation, son cœur passe d'environ 130 à 15 battements par minute. Sa température chute de 37 °C à 8 °C, parfois même 5 °C.",
+      "photo": "faune_extreme/photos/marmotte.jpg",
+      "credit": "Photo : Nils / iNaturalist (CC BY)",
+      "cadrage": "center 40%"
+    },
+    {
+      "type": "fait",
+      "titre": "Ce phoque creuse la glace avec ses dents",
+      "texte": "Sous la banquise antarctique, le phoque de Weddell garde ses trous de respiration ouverts en raclant la glace avec ses dents. Usées, elles pourraient un jour l'empêcher de se nourrir.",
+      "photo": "faune_extreme/photos/phoque_weddell.jpg",
+      "credit": "Photo : Erasmo Macaya Horta / iNaturalist (CC BY)",
+      "cadrage": "center"
+    },
+    {
+      "type": "fait",
+      "titre": "Cette chenille gèle chaque hiver… et revit",
+      "texte": "Dans l'Arctique, la chenille Gynaephora groenlandica reste congelée tout l'hiver et supporterait jusqu'à −70 °C. Les étés sont si courts qu'elle mettrait environ 7 ans à devenir papillon.",
+      "photo": "faune_extreme/photos/chenille_arctique.jpg",
+      "credit": "Photo : iNaturalist (CC0, domaine public)",
+      "cadrage": "center"
+    },
+    {
+      "type": "cta",
+      "titre": "Le plus impressionnant ?",
+      "choix": [
+        "La marmotte",
+        "Le phoque de Weddell",
+        "La chenille arctique"
+      ],
+      "texte": "Réponds juste avec son numéro 👇",
+      "action": "Abonne-toi : demain, 3 nouveaux animaux"
+    }
+  ],
+  "logo": "faune_extreme/logo.svg",
+  "style": {
+    "fond": "#0E2A1F",
+    "accent": "#FF7A1A",
+    "texte": "#F3EBDD",
+    "texte_doux": "#A9BFB2"
+  }
+}
