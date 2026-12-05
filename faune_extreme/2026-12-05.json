@@ -1,0 +1,53 @@
+{
+  "serie": "Le saviez-vous ?",
+  "compte": "@faune.extreme",
+  "slides": [
+    {
+      "type": "cover",
+      "titre": "3 animaux aux yeux hors du commun",
+      "sous_titre": "Le n°3 a des yeux en pierre →"
+    },
+    {
+      "type": "fait",
+      "titre": "Le tarsier a des yeux géants",
+      "texte": "Chacun de ses yeux est à peu près aussi gros que son cerveau. Trop grands pour bouger dans leurs orbites, ils l'obligent à tourner la tête de près de 180° de chaque côté.",
+      "photo": "faune_extreme/photos/tarsier.jpg",
+      "credit": "Photo : Yoav Daniel Bar-Ness / iNaturalist (CC BY) – Cephalopachus bancanus borneanus",
+      "cadrage": "center 35%"
+    },
+    {
+      "type": "fait",
+      "titre": "La crécerelle voit les pistes d'urine",
+      "texte": "Le faucon crécerelle perçoit les ultraviolets. Or l'urine des campagnols reflète ces UV : en survolant un champ, il repère leurs pistes et sait exactement où chasser.",
+      "photo": "faune_extreme/photos/crecerelle.jpg",
+      "credit": "Photo : iNaturalist (CC0, domaine public)",
+      "cadrage": "center"
+    },
+    {
+      "type": "fait",
+      "titre": "Le chiton voit avec des yeux en pierre",
+      "texte": "Ce petit mollusque marin porte des centaines d'yeux minuscules sur sa carapace. Leurs lentilles sont en aragonite, un minéral : assez pour distinguer la silhouette d'un prédateur.",
+      "photo": "faune_extreme/photos/chiton.jpg",
+      "credit": "Photo : iNaturalist (CC0, domaine public)",
+      "cadrage": "center"
+    },
+    {
+      "type": "cta",
+      "titre": "Le plus impressionnant ?",
+      "choix": [
+        "Le tarsier",
+        "Le faucon crécerelle",
+        "Le chiton"
+      ],
+      "texte": "Réponds juste avec son numéro 👇",
+      "action": "Abonne-toi : demain, 3 nouveaux animaux"
+    }
+  ],
+  "logo": "faune_extreme/logo.svg",
+  "style": {
+    "fond": "#0E2A1F",
+    "accent": "#FF7A1A",
+    "texte": "#F3EBDD",
+    "texte_doux": "#A9BFB2"
+  }
+}

@@ -947,5 +947,26 @@
   "attribution": "no rights reserved",
   "licence": "CC0",
   "credit": "Photo : no rights reserved / iNaturalist (CC0)"
+ },
+ "tarsier": {
+  "taxon": "Cephalopachus bancanus borneanus",
+  "observation": "https://www.inaturalist.org/observations/97621792",
+  "attribution": "(c) Yoav Daniel Bar-Ness, some rights reserved (CC BY)",
+  "licence": "CC BY",
+  "credit": "Photo : Yoav Daniel Bar-Ness / iNaturalist (CC BY) – Cephalopachus bancanus borneanus"
+ },
+ "crecerelle": {
+  "taxon": "Falco tinnunculus",
+  "observation": "https://www.inaturalist.org/observations/148613413",
+  "attribution": "no rights reserved",
+  "licence": "CC0",
+  "credit": "Photo : iNaturalist (CC0, domaine public)"
+ },
+ "chiton": {
+  "taxon": "Acanthopleura granulata",
+  "observation": "https://www.inaturalist.org/observations/106034013",
+  "attribution": "no rights reserved",
+  "licence": "CC0",
+  "credit": "Photo : iNaturalist (CC0, domaine public)"
  }
 }
