@@ -968,5 +968,26 @@
   "attribution": "no rights reserved",
   "licence": "CC0",
   "credit": "Photo : iNaturalist (CC0, domaine public)"
+ },
+ "moustique": {
+  "taxon": "Aedes albopictus",
+  "observation": "https://www.inaturalist.org/observations/175272691",
+  "attribution": "(c) Rafael Carbonell Font, some rights reserved (CC BY)",
+  "licence": "CC BY",
+  "credit": "Photo : Rafael Carbonell Font / iNaturalist (CC BY)"
+ },
+ "chouette_lapone": {
+  "taxon": "Strix nebulosa nebulosa",
+  "observation": "https://www.inaturalist.org/observations/5289241",
+  "attribution": "(c) Fyn Kynd, some rights reserved (CC BY-SA)",
+  "licence": "CC BY-SA",
+  "credit": "Photo : Fyn Kynd / iNaturalist (CC BY-SA) – Strix nebulosa nebulosa"
+ },
+ "morse": {
+  "taxon": "Odobenus rosmarus rosmarus",
+  "observation": "https://www.inaturalist.org/observations/180695142",
+  "attribution": "(c) Morten Ross, some rights reserved (CC BY)",
+  "licence": "CC BY",
+  "credit": "Photo : Morten Ross / iNaturalist (CC BY) – Odobenus rosmarus rosmarus"
  }
 }

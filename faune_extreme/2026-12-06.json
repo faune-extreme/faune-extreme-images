@@ -1,0 +1,53 @@
+{
+  "serie": "Le saviez-vous ?",
+  "compte": "@faune.extreme",
+  "slides": [
+    {
+      "type": "cover",
+      "titre": "3 animaux aux super-sens incroyables",
+      "sous_titre": "Le n°1 vous repère à 50 mètres →"
+    },
+    {
+      "type": "fait",
+      "titre": "Le moustique sent votre souffle de loin",
+      "texte": "Il repérerait le CO₂ que nous expirons à 10, voire 50 mètres. Il remonte ce panache, puis s'oriente grâce à notre odeur et à la chaleur de notre peau.",
+      "photo": "faune_extreme/photos/moustique.jpg",
+      "credit": "Photo : Rafael Carbonell Font / iNaturalist (CC BY)",
+      "cadrage": "center 40%"
+    },
+    {
+      "type": "fait",
+      "titre": "La chouette lapone entend sous la neige",
+      "texte": "Sans rien voir, elle localise au son un campagnol qui trotte sous 60 cm de neige. Puis elle plonge, serres en avant, et traverse la neige pour le saisir.",
+      "photo": "faune_extreme/photos/chouette_lapone.jpg",
+      "credit": "Photo : Fyn Kynd / iNaturalist (CC BY-SA) – Strix nebulosa nebulosa",
+      "cadrage": "40% 30%"
+    },
+    {
+      "type": "fait",
+      "titre": "Le morse « voit » avec sa moustache",
+      "texte": "Dans les fonds marins obscurs, ses 400 à 700 vibrisses ultrasensibles repèrent les coquillages enfouis. Elles distinguent même des coquilles dont la taille diffère de quelques millimètres !",
+      "photo": "faune_extreme/photos/morse.jpg",
+      "credit": "Photo : Morten Ross / iNaturalist (CC BY) – Odobenus rosmarus rosmarus",
+      "cadrage": "center 35%"
+    },
+    {
+      "type": "cta",
+      "titre": "Le plus impressionnant ?",
+      "choix": [
+        "Le moustique",
+        "La chouette lapone",
+        "Le morse"
+      ],
+      "texte": "Réponds juste avec son numéro 👇",
+      "action": "Abonne-toi : demain, 3 nouveaux animaux"
+    }
+  ],
+  "logo": "faune_extreme/logo.svg",
+  "style": {
+    "fond": "#0E2A1F",
+    "accent": "#FF7A1A",
+    "texte": "#F3EBDD",
+    "texte_doux": "#A9BFB2"
+  }
+}
