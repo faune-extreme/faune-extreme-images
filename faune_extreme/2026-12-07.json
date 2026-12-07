@@ -1,0 +1,53 @@
+{
+  "serie": "Le saviez-vous ?",
+  "compte": "@faune.extreme",
+  "slides": [
+    {
+      "type": "cover",
+      "titre": "3 animaux qui vivent au ralenti",
+      "sous_titre": "Le n°1 n'a pas bougé pendant 7 ans →"
+    },
+    {
+      "type": "fait",
+      "titre": "Le protée n'a pas bougé pendant 7 ans",
+      "texte": "Cette salamandre aveugle des grottes des Balkans peut rester au même endroit des années. Un individu suivi n'aurait quasiment pas bougé en 7 ans. Elle survivrait 10 ans sans manger !",
+      "photo": "faune_extreme/photos/protee.jpg",
+      "credit": "Photo : Wouter Beukema / iNaturalist (CC BY) – Proteus freyeri",
+      "cadrage": "center"
+    },
+    {
+      "type": "fait",
+      "titre": "Le paresseux ne descend qu'une fois par semaine",
+      "texte": "Il parcourt à peine 37 mètres par jour en moyenne. Et il ne quitte son arbre qu'environ une fois par semaine… pour descendre faire ses besoins au sol.",
+      "photo": "faune_extreme/photos/paresseux.jpg",
+      "credit": "Photo : Thomaz de Carvalho Callado / iNaturalist (CC BY) – Bradypus variegatus variegatus",
+      "cadrage": "center"
+    },
+    {
+      "type": "fait",
+      "titre": "L'engoulevent de Nuttall hiberne",
+      "texte": "C'est le seul oiseau connu capable d'hiberner. Caché dans les rochers, il peut rester engourdi des semaines entières. Les Hopis l'appelaient « celui qui dort ».",
+      "photo": "faune_extreme/photos/engoulevent.jpg",
+      "credit": "Photo : MarvalPhotography19 / iNaturalist (CC BY) – Phalaenoptilus nuttallii dickeyi",
+      "cadrage": "center"
+    },
+    {
+      "type": "cta",
+      "titre": "Le plus impressionnant ?",
+      "choix": [
+        "Le protée",
+        "Le paresseux",
+        "L'engoulevent de Nuttall"
+      ],
+      "texte": "Réponds juste avec son numéro 👇",
+      "action": "Abonne-toi : demain, 3 nouveaux animaux"
+    }
+  ],
+  "logo": "faune_extreme/logo.svg",
+  "style": {
+    "fond": "#0E2A1F",
+    "accent": "#FF7A1A",
+    "texte": "#F3EBDD",
+    "texte_doux": "#A9BFB2"
+  }
+}

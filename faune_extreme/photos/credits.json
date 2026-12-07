@@ -989,5 +989,26 @@
   "attribution": "(c) Morten Ross, some rights reserved (CC BY)",
   "licence": "CC BY",
   "credit": "Photo : Morten Ross / iNaturalist (CC BY) – Odobenus rosmarus rosmarus"
+ },
+ "protee": {
+  "taxon": "Proteus freyeri",
+  "observation": "https://www.inaturalist.org/observations/231578802",
+  "attribution": "(c) Wouter Beukema, some rights reserved (CC BY)",
+  "licence": "CC BY",
+  "credit": "Photo : Wouter Beukema / iNaturalist (CC BY) – Proteus freyeri"
+ },
+ "paresseux": {
+  "taxon": "Bradypus variegatus variegatus",
+  "observation": "https://www.inaturalist.org/observations/173122648",
+  "attribution": "(c) Thomaz de Carvalho Callado, some rights reserved (CC BY)",
+  "licence": "CC BY",
+  "credit": "Photo : Thomaz de Carvalho Callado / iNaturalist (CC BY) – Bradypus variegatus variegatus"
+ },
+ "engoulevent": {
+  "taxon": "Phalaenoptilus nuttallii dickeyi",
+  "observation": "https://www.inaturalist.org/observations/141813796",
+  "attribution": "(c) MarvalPhotography19, some rights reserved (CC BY)",
+  "licence": "CC BY",
+  "credit": "Photo : MarvalPhotography19 / iNaturalist (CC BY) – Phalaenoptilus nuttallii dickeyi"
  }
 }
