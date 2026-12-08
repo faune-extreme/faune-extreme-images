@@ -1,0 +1,53 @@
+{
+  "serie": "Le saviez-vous ?",
+  "compte": "@faune.extreme",
+  "slides": [
+    {
+      "type": "cover",
+      "titre": "3 animaux aux super-sens",
+      "sous_titre": "Le n°1 a servi à repérer des fuites de gaz →"
+    },
+    {
+      "type": "fait",
+      "titre": "L'urubu sent les fuites de gaz",
+      "texte": "Ce vautour flaire la viande en décomposition, même cachée sous la forêt. En 1938, des techniciens repéraient des fuites de gaz en guettant les urubus qui tournoyaient au-dessus des tuyaux !",
+      "photo": "faune_extreme/photos/urubu.jpg",
+      "credit": "Photo : Seig / iNaturalist (CC BY)",
+      "cadrage": "center"
+    },
+    {
+      "type": "fait",
+      "titre": "Le rat géant flaire les mines",
+      "texte": "Au Cambodge, le rat Magawa a détecté 71 mines et 38 explosifs. Un de ces rats fouille 200 m² en 30 minutes, contre environ 4 jours pour un démineur humain !",
+      "photo": "faune_extreme/photos/rat_geant.jpg",
+      "credit": "Photo : Carrie Seltzer / iNaturalist (CC BY) – Cricetomys ansorgei",
+      "cadrage": "center"
+    },
+    {
+      "type": "fait",
+      "titre": "L'espadon chauffe ses yeux",
+      "texte": "Il chasse dans des eaux à 3 °C, mais un organe chauffant garde ses yeux et son cerveau 10 à 15 °C plus chauds. Résultat : une vision plus de 10 fois plus rapide !",
+      "photo": "faune_extreme/photos/espadon.jpg",
+      "credit": "Photo : Sylvain Eichhorn / iNaturalist (CC BY)",
+      "cadrage": "center"
+    },
+    {
+      "type": "cta",
+      "titre": "Le plus impressionnant ?",
+      "choix": [
+        "L'urubu",
+        "Le rat géant africain",
+        "L'espadon"
+      ],
+      "texte": "Réponds juste avec son numéro 👇",
+      "action": "Abonne-toi : demain, 3 nouveaux animaux"
+    }
+  ],
+  "logo": "faune_extreme/logo.svg",
+  "style": {
+    "fond": "#0E2A1F",
+    "accent": "#FF7A1A",
+    "texte": "#F3EBDD",
+    "texte_doux": "#A9BFB2"
+  }
+}

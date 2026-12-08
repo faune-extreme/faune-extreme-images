@@ -1010,5 +1010,26 @@
   "attribution": "(c) MarvalPhotography19, some rights reserved (CC BY)",
   "licence": "CC BY",
   "credit": "Photo : MarvalPhotography19 / iNaturalist (CC BY) – Phalaenoptilus nuttallii dickeyi"
+ },
+ "urubu": {
+  "taxon": "Cathartes aura",
+  "observation": "https://www.inaturalist.org/observations/33290971",
+  "attribution": "(c) Seig, some rights reserved (CC BY)",
+  "licence": "CC BY",
+  "credit": "Photo : Seig / iNaturalist (CC BY)"
+ },
+ "rat_geant": {
+  "taxon": "Cricetomys ansorgei",
+  "observation": "http://www.inaturalist.org/observations/3707363",
+  "attribution": "(c) Carrie Seltzer, some rights reserved (CC BY)",
+  "licence": "CC BY",
+  "credit": "Photo : Carrie Seltzer / iNaturalist (CC BY) – Cricetomys ansorgei"
+ },
+ "espadon": {
+  "taxon": "Xiphias gladius",
+  "observation": "https://www.inaturalist.org/observations/156410761",
+  "attribution": "(c) Sylvain Eichhorn, some rights reserved (CC BY)",
+  "licence": "CC BY",
+  "credit": "Photo : Sylvain Eichhorn / iNaturalist (CC BY)"
  }
 }
