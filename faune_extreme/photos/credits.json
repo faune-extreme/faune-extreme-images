@@ -1031,5 +1031,26 @@
   "attribution": "(c) Sylvain Eichhorn, some rights reserved (CC BY)",
   "licence": "CC BY",
   "credit": "Photo : Sylvain Eichhorn / iNaturalist (CC BY)"
+ },
+ "renard_roux": {
+  "taxon": "Vulpes vulpes",
+  "observation": "https://www.inaturalist.org/observations/36315268",
+  "attribution": "(c) Алина Урусова, some rights reserved (CC BY)",
+  "licence": "CC BY",
+  "credit": "Photo : Алина Урусова / iNaturalist (CC BY)"
+ },
+ "caouanne": {
+  "taxon": "Caretta caretta",
+  "observation": "https://www.inaturalist.org/observations/240748882",
+  "attribution": "(c) Michael Bommerer, some rights reserved (CC BY)",
+  "licence": "CC BY",
+  "credit": "Photo : Michael Bommerer / iNaturalist (CC BY)"
+ },
+ "bogong": {
+  "taxon": "Agrotis infusa",
+  "observation": "https://www.inaturalist.org/observations/204963150",
+  "attribution": "(c) Possums' End, some rights reserved (CC BY)",
+  "licence": "CC BY",
+  "credit": "Photo : Possums' End / iNaturalist (CC BY)"
  }
 }

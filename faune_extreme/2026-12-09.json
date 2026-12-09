@@ -1,0 +1,53 @@
+{
+  "serie": "Le saviez-vous ?",
+  "compte": "@faune.extreme",
+  "slides": [
+    {
+      "type": "cover",
+      "titre": "3 animaux qui ont une boussole dans la tête",
+      "sous_titre": "Le n°1 s'en sert pour chasser →"
+    },
+    {
+      "type": "fait",
+      "titre": "Le renard vise grâce au champ magnétique",
+      "texte": "Quand il bondit sur une souris cachée sous la neige, le renard roux saute surtout vers le nord-est. Dans cette direction, 73 % de ses attaques réussissent, contre environ 18 % ailleurs.",
+      "photo": "faune_extreme/photos/renard_roux.jpg",
+      "credit": "Photo : Алина Урусова / iNaturalist (CC BY)",
+      "cadrage": "center"
+    },
+    {
+      "type": "fait",
+      "titre": "La caouanne retrouve sa plage natale",
+      "texte": "Bébé, cette tortue marine mémoriserait la « signature » magnétique de sa plage. Des années et des milliers de kilomètres plus tard, elle reviendrait pondre tout près de là où elle est née.",
+      "photo": "faune_extreme/photos/caouanne.jpg",
+      "credit": "Photo : Michael Bommerer / iNaturalist (CC BY)",
+      "cadrage": "center"
+    },
+    {
+      "type": "fait",
+      "titre": "Ce papillon de nuit lit les étoiles",
+      "texte": "Chaque printemps, des millions de papillons Bogong parcourent jusqu'à 1 000 km en Australie vers des grottes qu'ils n'ont jamais vues. Pour s'orienter : la Voie lactée et le champ magnétique.",
+      "photo": "faune_extreme/photos/bogong.jpg",
+      "credit": "Photo : Possums' End / iNaturalist (CC BY)",
+      "cadrage": "center"
+    },
+    {
+      "type": "cta",
+      "titre": "Le plus impressionnant ?",
+      "choix": [
+        "Le renard roux",
+        "La tortue caouanne",
+        "Le papillon Bogong"
+      ],
+      "texte": "Réponds juste avec son numéro 👇",
+      "action": "Abonne-toi : demain, 3 nouveaux animaux"
+    }
+  ],
+  "logo": "faune_extreme/logo.svg",
+  "style": {
+    "fond": "#0E2A1F",
+    "accent": "#FF7A1A",
+    "texte": "#F3EBDD",
+    "texte_doux": "#A9BFB2"
+  }
+}
