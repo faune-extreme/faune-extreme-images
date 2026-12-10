@@ -1,0 +1,53 @@
+{
+  "serie": "Le saviez-vous ?",
+  "compte": "@faune.extreme",
+  "slides": [
+    {
+      "type": "cover",
+      "titre": "3 animaux aux super-sens hors du commun",
+      "sous_titre": "Le n°1 entend à plus de 10 km →"
+    },
+    {
+      "type": "fait",
+      "titre": "Le loup entend à plus de 10 km",
+      "texte": "Selon l'International Wolf Center, un loup gris percevrait des sons situés à 10, voire 16 km selon le terrain et le vent. Il capte aussi des ultrasons inaudibles pour nous.",
+      "photo": "faune_extreme/photos/loup.jpg",
+      "credit": "Photo : James Telford / iNaturalist (CC BY)",
+      "cadrage": "center"
+    },
+    {
+      "type": "fait",
+      "titre": "Ce poisson « voit » avec l'électricité",
+      "texte": "Dans les eaux troubles d'Afrique, le poisson-éléphant émet des décharges électriques et lit leur écho grâce à son long menton. Il jugerait ainsi la distance, la taille et la nature d'un objet.",
+      "photo": "faune_extreme/photos/poisson_elephant.jpg",
+      "credit": "Photo : John P Friel / iNaturalist (CC BY)",
+      "cadrage": "center"
+    },
+    {
+      "type": "fait",
+      "titre": "Ce papillon sent une seule molécule",
+      "texte": "Les antennes du bombyx mâle, le papillon du ver à soie, traquent la phéromone de la femelle : une seule molécule suffirait à faire réagir l'un de ses neurones olfactifs.",
+      "photo": "faune_extreme/photos/bombyx.jpg",
+      "credit": "Photo : iNaturalist (CC0) – Bombyx mandarina",
+      "cadrage": "center"
+    },
+    {
+      "type": "cta",
+      "titre": "Le plus impressionnant ?",
+      "choix": [
+        "Le loup gris",
+        "Le poisson-éléphant",
+        "Le bombyx du mûrier"
+      ],
+      "texte": "Réponds juste avec son numéro 👇",
+      "action": "Abonne-toi : demain, 3 nouveaux animaux"
+    }
+  ],
+  "logo": "faune_extreme/logo.svg",
+  "style": {
+    "fond": "#0E2A1F",
+    "accent": "#FF7A1A",
+    "texte": "#F3EBDD",
+    "texte_doux": "#A9BFB2"
+  }
+}

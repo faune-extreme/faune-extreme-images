@@ -376,6 +376,14 @@
         "tortue caouanne (Caretta caretta)",
         "papillon Bogong (Agrotis infusa)"
       ]
+    },
+    {
+      "date": "2026-12-10",
+      "animaux": [
+        "loup gris (Canis lupus)",
+        "poisson-éléphant (Gnathonemus petersii)",
+        "bombyx du mûrier (Bombyx mori, photo Bombyx mandarina)"
+      ]
     }
   ],
   "reserve": []
