@@ -1,0 +1,53 @@
+{
+  "serie": "Le saviez-vous ?",
+  "compte": "@faune.extreme",
+  "slides": [
+    {
+      "type": "cover",
+      "titre": "3 animaux au corps vraiment bizarre",
+      "sous_titre": "Le n°1 a 24 yeux… mais aucun cerveau →"
+    },
+    {
+      "type": "fait",
+      "titre": "La cuboméduse a 24 yeux… sans cerveau",
+      "texte": "Cette méduse-boîte possède 24 yeux répartis en quatre grappes, dont certains dotés d'un vrai cristallin. Pourtant, elle n'a pas de cerveau central : un simple réseau de nerfs lui suffit pour s'orienter.",
+      "photo": "faune_extreme/photos/cubomeduse.jpg",
+      "credit": "Photo : Robin White / iNaturalist (CC BY) – Alatina alata",
+      "cadrage": "center"
+    },
+    {
+      "type": "fait",
+      "titre": "Le « genou » du flamant est… sa cheville",
+      "texte": "Ses pattes semblent plier à l'envers ? Illusion : ce que l'on prend pour son genou est en réalité sa cheville. Son vrai genou est caché sous ses plumes, tout près du corps.",
+      "photo": "faune_extreme/photos/flamant_rose.jpg",
+      "credit": "Photo : no rights reserved / iNaturalist (CC0)",
+      "cadrage": "center 15%"
+    },
+    {
+      "type": "fait",
+      "titre": "Le grillon entend avec ses pattes",
+      "texte": "Ses oreilles ne sont pas sur sa tête : ses tympans se trouvent sur ses pattes avant, juste sous le « genou ». C'est ainsi que la femelle repère le chant du mâle.",
+      "photo": "faune_extreme/photos/grillon.jpg",
+      "credit": "Photo : Roman / iNaturalist (CC BY)",
+      "cadrage": "center"
+    },
+    {
+      "type": "cta",
+      "titre": "Le plus impressionnant ?",
+      "choix": [
+        "La cuboméduse",
+        "Le flamant rose",
+        "Le grillon champêtre"
+      ],
+      "texte": "Réponds juste avec son numéro 👇",
+      "action": "Abonne-toi : demain, 3 nouveaux animaux"
+    }
+  ],
+  "logo": "faune_extreme/logo.svg",
+  "style": {
+    "fond": "#0E2A1F",
+    "accent": "#FF7A1A",
+    "texte": "#F3EBDD",
+    "texte_doux": "#A9BFB2"
+  }
+}
