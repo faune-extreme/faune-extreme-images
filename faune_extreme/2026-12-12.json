@@ -1,0 +1,53 @@
+{
+  "serie": "Le saviez-vous ?",
+  "compte": "@faune.extreme",
+  "slides": [
+    {
+      "type": "cover",
+      "titre": "3 animaux qui ne font rien comme les autres",
+      "sous_titre": "Le n°1 : c'est le papa qui accouche →"
+    },
+    {
+      "type": "fait",
+      "titre": "Chez l'hippocampe, le papa accouche",
+      "texte": "La femelle dépose ses œufs dans une poche sur le ventre du mâle. Il les porte plusieurs semaines, puis expulse les bébés : des centaines, parfois plus de 1 000 d'un coup.",
+      "photo": "faune_extreme/photos/hippocampe.jpg",
+      "credit": "Photo : Pauline Walsh Jacobson / iNaturalist (CC BY) – Hippocampus reidi",
+      "cadrage": "center"
+    },
+    {
+      "type": "fait",
+      "titre": "Le gypaète, mangeur d'os",
+      "texte": "Les os feraient 70 à 90 % de son menu. Trop gros ? Il les lâche du haut des airs sur des rochers pour les briser, puis son estomac ultra-acide les dissout.",
+      "photo": "faune_extreme/photos/gypaete.jpg",
+      "credit": "Photo : Diego González Dopico / iNaturalist (CC BY)",
+      "cadrage": "72% center"
+    },
+    {
+      "type": "fait",
+      "titre": "Une cigale enterrée 17 ans",
+      "texte": "Ses larves sucent la sève des racines pendant 17 ans. Puis des milliards sortent la même année, parfois plus de 300 au mètre carré… pour quelques semaines seulement à l'air libre.",
+      "photo": "faune_extreme/photos/cigale_periodique.jpg",
+      "credit": "Photo : anonyme / iNaturalist (CC0)",
+      "cadrage": "70% center"
+    },
+    {
+      "type": "cta",
+      "titre": "Le plus impressionnant ?",
+      "choix": [
+        "L'hippocampe",
+        "Le gypaète barbu",
+        "La cigale périodique"
+      ],
+      "texte": "Réponds juste avec son numéro 👇",
+      "action": "Abonne-toi : demain, 3 nouveaux animaux"
+    }
+  ],
+  "logo": "faune_extreme/logo.svg",
+  "style": {
+    "fond": "#0E2A1F",
+    "accent": "#FF7A1A",
+    "texte": "#F3EBDD",
+    "texte_doux": "#A9BFB2"
+  }
+}

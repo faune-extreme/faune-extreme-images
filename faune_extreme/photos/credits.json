@@ -1094,5 +1094,26 @@
   "attribution": "(c) Roman, some rights reserved (CC BY)",
   "licence": "CC BY",
   "credit": "Photo : Roman / iNaturalist (CC BY)"
+ },
+ "hippocampe": {
+  "taxon": "Hippocampus reidi",
+  "observation": "https://www.inaturalist.org/observations/142841579",
+  "attribution": "(c) Pauline Walsh Jacobson, some rights reserved (CC BY)",
+  "licence": "CC BY",
+  "credit": "Photo : Pauline Walsh Jacobson / iNaturalist (CC BY) – Hippocampus reidi"
+ },
+ "gypaete": {
+  "taxon": "Gypaetus barbatus barbatus",
+  "observation": "https://www.inaturalist.org/observations/393603516",
+  "attribution": "(c) Diego González Dopico, some rights reserved (CC BY)",
+  "licence": "CC BY",
+  "credit": "Photo : Diego González Dopico / iNaturalist (CC BY) – Gypaetus barbatus barbatus"
+ },
+ "cigale_periodique": {
+  "taxon": "Magicicada septendecim",
+  "observation": "https://www.inaturalist.org/observations/81817510",
+  "attribution": "no rights reserved",
+  "licence": "CC0",
+  "credit": "Photo : no rights reserved / iNaturalist (CC0)"
  }
 }
