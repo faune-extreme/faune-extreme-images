@@ -1115,5 +1115,26 @@
   "attribution": "no rights reserved",
   "licence": "CC0",
   "credit": "Photo : no rights reserved / iNaturalist (CC0)"
+ },
+ "ours_brun": {
+  "taxon": "Ursus arctos arctos",
+  "observation": "https://www.inaturalist.org/observations/7383584",
+  "attribution": "(c) Annika Lindqvist, some rights reserved (CC BY)",
+  "licence": "CC BY",
+  "credit": "Photo : Annika Lindqvist / iNaturalist (CC BY) – Ursus arctos arctos"
+ },
+ "mesange_tete_noire": {
+  "taxon": "Poecile atricapillus",
+  "observation": "https://www.inaturalist.org/observations/93952311",
+  "attribution": "(c) Blake Ross, some rights reserved (CC BY)",
+  "licence": "CC BY",
+  "credit": "Photo : Blake Ross / iNaturalist (CC BY)"
+ },
+ "grylloblatte": {
+  "taxon": "Grylloblatta campodeiformis campodeiformis",
+  "observation": "https://www.inaturalist.org/observations/185971655",
+  "attribution": "no rights reserved",
+  "licence": "CC0",
+  "credit": "Photo : no rights reserved / iNaturalist (CC0) – Grylloblatta campodeiformis campodeiformis"
  }
 }

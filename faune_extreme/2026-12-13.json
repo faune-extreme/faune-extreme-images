@@ -1,0 +1,53 @@
+{
+  "serie": "Le saviez-vous ?",
+  "compte": "@faune.extreme",
+  "slides": [
+    {
+      "type": "cover",
+      "titre": "3 animaux qui se moquent de l'hiver",
+      "sous_titre": "Le n°1 ne va pas aux toilettes de tout l'hiver →"
+    },
+    {
+      "type": "fait",
+      "titre": "L'ours brun se retient tout l'hiver",
+      "texte": "Pendant des mois au fond de sa tanière, il ne mange pas, ne boit pas, n'urine pas et ne défèque pas. Son corps recycle ses déchets en protéines : au printemps, ses muscles sont intacts.",
+      "photo": "faune_extreme/photos/ours_brun.jpg",
+      "credit": "Photo : Annika Lindqvist / iNaturalist (CC BY) – Ursus arctos arctos",
+      "cadrage": "60% center"
+    },
+    {
+      "type": "fait",
+      "titre": "La mésange qui se refroidit la nuit",
+      "texte": "Par des nuits à −40 °C, cette mésange d'une dizaine de grammes baisse volontairement sa température d'environ 7 °C pour économiser son énergie. Elle brûle presque toute sa graisse… et la reprend le lendemain.",
+      "photo": "faune_extreme/photos/mesange_tete_noire.jpg",
+      "credit": "Photo : Blake Ross / iNaturalist (CC BY)",
+      "cadrage": "center 30%"
+    },
+    {
+      "type": "fait",
+      "titre": "Ta main pourrait la tuer",
+      "texte": "Cet insecte des glaciers reste actif vers 0 °C, au bord des neiges éternelles. Il ne supporte ni le grand froid ni la chaleur : la tiédeur d'une main humaine pourrait lui être fatale.",
+      "photo": "faune_extreme/photos/grylloblatte.jpg",
+      "credit": "Photo : anonyme / iNaturalist (CC0) – Grylloblatta campodeiformis",
+      "cadrage": "center 32%"
+    },
+    {
+      "type": "cta",
+      "titre": "Le plus impressionnant ?",
+      "choix": [
+        "L'ours brun",
+        "La mésange à tête noire",
+        "La grylloblatte"
+      ],
+      "texte": "Réponds juste avec son numéro 👇",
+      "action": "Abonne-toi : demain, 3 nouveaux animaux"
+    }
+  ],
+  "logo": "faune_extreme/logo.svg",
+  "style": {
+    "fond": "#0E2A1F",
+    "accent": "#FF7A1A",
+    "texte": "#F3EBDD",
+    "texte_doux": "#A9BFB2"
+  }
+}
