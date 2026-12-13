@@ -19,7 +19,7 @@ FONDU = 0.5
 def main():
     dossier, sortie = Path(sys.argv[1]), Path(sys.argv[2])
     slides = sorted(dossier.glob("slide_*.png"))
-    durees = [4] + [7] * (len(slides) - 2) + [5]
+    durees = [3] + [6] * (len(slides) - 2) + [3]
     with tempfile.TemporaryDirectory() as tmp:
         clips = []
         for i, (img, d) in enumerate(zip(slides, durees)):

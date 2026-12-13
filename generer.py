@@ -150,6 +150,28 @@ def classes(s):
     return "slide avec-photo" if s["type"] == "fait" and s.get("photo") else "slide"
 
 
+def page_accroche(data, s):
+    """Première image du Reel : photo plein écran + phrase choc (pas de mise en page de slide)."""
+    return f"""<!doctype html><html><head><meta charset="utf-8"><style>{make_css()}
+.hook {{ position:relative; width:{LARGEUR}px; height:{HAUTEUR}px; overflow:hidden; }}
+.hook .fond {{ position:absolute; inset:0; background-size:cover; background-image:url({data_uri(s['photo'])});
+   background-position:{esc(s.get('cadrage','center'))}; }}
+.hook .voile {{ position:absolute; inset:0; background:linear-gradient(180deg, rgba(0,0,0,.45) 0%, rgba(0,0,0,0) 22%,
+   rgba(0,0,0,0) 45%, rgba(0,0,0,.82) 78%, rgba(0,0,0,.9) 100%); }}
+.hook .badge {{ position:absolute; top:150px; left:80px; font-size:38px; padding:16px 34px; }}
+.hook .phrase {{ position:absolute; left:80px; right:80px; bottom:330px; color:#fff; font-size:96px; font-weight:800;
+   line-height:1.06; letter-spacing:-2px; text-shadow:0 4px 30px rgba(0,0,0,.5); }}
+.hook .phrase em {{ font-style:normal; color:{ACCENT}; }}
+.hook .suite {{ position:absolute; left:80px; bottom:220px; color:{ACCENT}; font-size:42px; font-weight:700; }}
+.hook .compte {{ position:absolute; left:80px; bottom:110px; color:#fff; font-size:32px; opacity:.85; }}
+</style></head><body><div class="hook"><div class="fond"></div><div class="voile"></div>
+<span class="badge">{esc(data['serie'])}</span>
+<div class="phrase">{mettre_en_valeur(s['texte'])}</div>
+<div class="suite">{esc(s.get('suite', 'Et ce n\'est pas le plus fou… →'))}</div>
+<div class="compte">{logo_svg(data)}{esc(data['compte'])}</div>
+</div></body></html>"""
+
+
 def page_html(data, i):
     total = len(data["slides"])
     s = data["slides"][i]
@@ -180,10 +202,13 @@ def main():
         nav = pw.chromium.launch()
         page = nav.new_page(viewport={"width": LARGEUR, "height": HAUTEUR})
         for i in range(len(data["slides"])):
-            page.set_content(page_html(data, i), wait_until="networkidle")
+            html = page_html(data, i)
+            if reel and i == 0 and data.get("accroche"):
+                html = page_accroche(data, data["accroche"])   # le Reel s'ouvre sur l'accroche, pas sur la couverture
+            page.set_content(html, wait_until="networkidle")
             # Sécurité : si le texte déborde, on réduit la taille des polices jusqu'à ce qu'il tienne
             reduit = page.evaluate("""() => {
-                const c = document.querySelector('.centre'); let n = 0;
+                const c = document.querySelector('.centre'); let n = 0; if (!c) return 0;
                 while (c.scrollHeight > c.clientHeight + 1 && n < 12) {
                     c.querySelectorAll('h1,h2,p,.sous').forEach(e => {
                         e.style.fontSize = (parseFloat(getComputedStyle(e).fontSize) * 0.95) + 'px'; });
