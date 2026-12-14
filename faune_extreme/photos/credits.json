@@ -1136,5 +1136,26 @@
   "attribution": "no rights reserved",
   "licence": "CC0",
   "credit": "Photo : no rights reserved / iNaturalist (CC0) – Grylloblatta campodeiformis campodeiformis"
+ },
+ "scarabee_cuirasse": {
+  "taxon": "Phloeodes diabolicus",
+  "observation": "https://www.inaturalist.org/observations/272371341",
+  "attribution": "(c) William Walker, some rights reserved (CC BY)",
+  "licence": "CC BY",
+  "credit": "Photo : William Walker / iNaturalist (CC BY)"
+ },
+ "pangolin": {
+  "taxon": "Smutsia temminckii",
+  "observation": "https://www.inaturalist.org/observations/120089190",
+  "attribution": "(c) desertnaturalist, some rights reserved (CC BY)",
+  "licence": "CC BY",
+  "credit": "Photo : desertnaturalist / iNaturalist (CC BY)"
+ },
+ "escargot_pied_ecailleux": {
+  "taxon": "Chrysomallon squamiferum",
+  "observation": "https://www.inaturalist.org/taxa/912567",
+  "attribution": "(c) Kentaro Nakamura, Hiromi Watanabe, Junichi Miyazaki, Ken Takai, Shinsuke Kawagucci, Takuro Noguchi, Suguru Nemoto, Tomo-o Watsuji, Takuya Matsuzaki, Takazo Shibuya, Kei Okamura, Masashi Mochizuki, Yuji Orihashi, Tamaki Ura, Akira Asada, Daniel Marie, Meer, some rights reserved (CC BY)",
+  "licence": "CC BY",
+  "credit": "Photo : Kentaro Nakamura / iNaturalist (CC BY)"
  }
 }

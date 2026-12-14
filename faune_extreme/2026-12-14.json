@@ -1,0 +1,59 @@
+{
+  "serie": "Le saviez-vous ?",
+  "compte": "@faune.extreme",
+  "slides": [
+    {
+      "type": "cover",
+      "titre": "3 animaux blindés comme des tanks",
+      "sous_titre": "Le n°1 survit au passage d'une voiture →"
+    },
+    {
+      "type": "fait",
+      "titre": "Le scarabée qu'une voiture n'écrase pas",
+      "texte": "Le scarabée cuirassé diabolique, un insecte de Californie, encaisse une force d'environ 39 000 fois son poids. Des chercheurs l'ont vérifié : il survit même quand une voiture lui roule dessus.",
+      "photo": "faune_extreme/photos/scarabee_cuirasse.jpg",
+      "credit": "Photo : William Walker / iNaturalist (CC BY)",
+      "cadrage": "center 60%"
+    },
+    {
+      "type": "fait",
+      "titre": "Le pangolin résiste aux lions",
+      "texte": "Seul mammifère couvert d'écailles, il porte une armure de kératine, comme nos ongles, qui pèserait environ 20 % de son poids. Menacé, il se roule en boule : même des lions finissent souvent par renoncer.",
+      "photo": "faune_extreme/photos/pangolin.jpg",
+      "credit": "Photo : desertnaturalist / iNaturalist (CC BY)",
+      "cadrage": "center"
+    },
+    {
+      "type": "fait",
+      "titre": "L'escargot à la coquille de fer",
+      "texte": "Entre 1 700 et 2 800 m de fond, près de sources chaudes de l'océan Indien, cet escargot fabrique une coquille et des écailles recouvertes de sulfure de fer. Une armure métallique unique chez les animaux.",
+      "photo": "faune_extreme/photos/escargot_pied_ecailleux.jpg",
+      "credit": "Photo : Kentaro Nakamura / iNaturalist (CC BY)",
+      "cadrage": "center"
+    },
+    {
+      "type": "cta",
+      "titre": "Le plus impressionnant ?",
+      "choix": [
+        "Le scarabée cuirassé",
+        "Le pangolin",
+        "L'escargot à pied écailleux"
+      ],
+      "texte": "Réponds juste avec son numéro 👇",
+      "action": "Abonne-toi : demain, 3 nouveaux animaux"
+    }
+  ],
+  "logo": "faune_extreme/logo.svg",
+  "style": {
+    "fond": "#0E2A1F",
+    "accent": "#FF7A1A",
+    "texte": "#F3EBDD",
+    "texte_doux": "#A9BFB2"
+  },
+  "accroche": {
+    "photo": "faune_extreme/photos/scarabee_cuirasse.jpg",
+    "cadrage": "center",
+    "texte": "Une voiture lui roule dessus… il survit",
+    "suite": "Et ce n'est pas le plus fou… →"
+  }
+}
