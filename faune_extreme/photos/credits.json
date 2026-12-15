@@ -1157,5 +1157,26 @@
   "attribution": "(c) Kentaro Nakamura, Hiromi Watanabe, Junichi Miyazaki, Ken Takai, Shinsuke Kawagucci, Takuro Noguchi, Suguru Nemoto, Tomo-o Watsuji, Takuya Matsuzaki, Takazo Shibuya, Kei Okamura, Masashi Mochizuki, Yuji Orihashi, Tamaki Ura, Akira Asada, Daniel Marie, Meer, some rights reserved (CC BY)",
   "licence": "CC BY",
   "credit": "Photo : Kentaro Nakamura / iNaturalist (CC BY)"
+ },
+ "zebre": {
+  "taxon": "Equus quagga boehmi",
+  "observation": "https://www.inaturalist.org/observations/58970711",
+  "attribution": "no rights reserved",
+  "licence": "CC0",
+  "credit": "Photo : no rights reserved / iNaturalist (CC0) – Equus quagga boehmi"
+ },
+ "poisson_clown": {
+  "taxon": "Amphiprion ocellaris",
+  "observation": "https://www.inaturalist.org/observations/186386610",
+  "attribution": "(c) Petr Knotek, some rights reserved (CC BY)",
+  "licence": "CC BY",
+  "credit": "Photo : Petr Knotek / iNaturalist (CC BY)"
+ },
+ "fourmi_machoires": {
+  "taxon": "Odontomachus bauri",
+  "observation": "https://www.inaturalist.org/observations/99793658",
+  "attribution": "no rights reserved",
+  "licence": "CC0",
+  "credit": "Photo : no rights reserved / iNaturalist (CC0)"
  }
 }

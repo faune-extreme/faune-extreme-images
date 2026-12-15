@@ -1,0 +1,59 @@
+{
+  "serie": "Le saviez-vous ?",
+  "compte": "@faune.extreme",
+  "slides": [
+    {
+      "type": "cover",
+      "titre": "3 animaux qui cachent bien leur jeu",
+      "sous_titre": "Le n°1 porte un pyjama anti-mouches →"
+    },
+    {
+      "type": "fait",
+      "titre": "Le zèbre a des rayures anti-mouches",
+      "texte": "Des chercheurs ont habillé des chevaux de manteaux rayés : les taons s'en approchaient, mais rataient presque tous leur atterrissage. Les rayures brouilleraient leur vision au dernier moment.",
+      "photo": "faune_extreme/photos/zebre.jpg",
+      "credit": "Photo : iNaturalist (domaine public, CC0)",
+      "cadrage": "center"
+    },
+    {
+      "type": "fait",
+      "titre": "Le poisson-clown change de sexe",
+      "texte": "Tous naissent mâles. Dans chaque anémone, le plus grand poisson est la seule femelle. Si elle meurt, le plus gros mâle se transforme en femelle et prend sa place.",
+      "photo": "faune_extreme/photos/poisson_clown.jpg",
+      "credit": "Photo : Petr Knotek / iNaturalist (CC BY)",
+      "cadrage": "center"
+    },
+    {
+      "type": "fait",
+      "titre": "La fourmi aux mâchoires-pièges",
+      "texte": "Ses mandibules se referment jusqu'à 230 km/h, l'un des mouvements les plus rapides du monde animal. En les claquant contre le sol, elle s'éjecte dans les airs pour fuir un danger.",
+      "photo": "faune_extreme/photos/fourmi_machoires.jpg",
+      "credit": "Photo : iNaturalist (domaine public, CC0)",
+      "cadrage": "center"
+    },
+    {
+      "type": "cta",
+      "titre": "Le plus impressionnant ?",
+      "choix": [
+        "Le zèbre",
+        "Le poisson-clown",
+        "La fourmi à mâchoires-pièges"
+      ],
+      "texte": "Réponds juste avec son numéro 👇",
+      "action": "Abonne-toi : demain, 3 nouveaux animaux"
+    }
+  ],
+  "logo": "faune_extreme/logo.svg",
+  "style": {
+    "fond": "#0E2A1F",
+    "accent": "#FF7A1A",
+    "texte": "#F3EBDD",
+    "texte_doux": "#A9BFB2"
+  },
+  "accroche": {
+    "photo": "faune_extreme/photos/poisson_clown.jpg",
+    "cadrage": "68% center",
+    "texte": "Chez Nemo, quand maman meurt, papa devient femelle",
+    "suite": "Et ce n'est pas le plus fou… →"
+  }
+}
