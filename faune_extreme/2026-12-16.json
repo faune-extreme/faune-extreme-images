@@ -1,0 +1,59 @@
+{
+  "serie": "Le saviez-vous ?",
+  "compte": "@faune.extreme",
+  "slides": [
+    {
+      "type": "cover",
+      "titre": "3 animaux aux armes secrètes",
+      "sous_titre": "Le n°1 se moque du venin de cobra →"
+    },
+    {
+      "type": "fait",
+      "titre": "La mangouste résiste au cobra",
+      "texte": "Une mutation de ses récepteurs nerveux empêche le venin du cobra de bien s'y fixer. Sans être totalement immunisée, elle survit à des doses qui tueraient d'autres animaux.",
+      "photo": "faune_extreme/photos/mangouste.jpg",
+      "credit": "Photo : Paulo Martins / iNaturalist (CC BY-SA)",
+      "cadrage": "center 35%"
+    },
+    {
+      "type": "fait",
+      "titre": "La limule a un sang bleu précieux",
+      "texte": "Riche en cuivre, son sang bleu sert à vérifier que vaccins et médicaments injectables ne contiennent pas de toxines bactériennes. Et elle peuplait déjà les mers bien avant les dinosaures.",
+      "photo": "faune_extreme/photos/limule.jpg",
+      "credit": "Photo : Ryan Hearty / iNaturalist (CC BY)",
+      "cadrage": "center"
+    },
+    {
+      "type": "fait",
+      "titre": "L'oie qui survole l'Himalaya",
+      "texte": "L'oie à tête barrée franchit l'Himalaya en 7 à 8 heures de vol, parfois à plus de 7 000 m, où l'air contient moins de la moitié de l'oxygène du niveau de la mer.",
+      "photo": "faune_extreme/photos/oie_tete_barree.jpg",
+      "credit": "Photo : rober025 / iNaturalist (CC BY)",
+      "cadrage": "center 8%"
+    },
+    {
+      "type": "cta",
+      "titre": "Le plus impressionnant ?",
+      "choix": [
+        "La mangouste",
+        "La limule",
+        "L'oie à tête barrée"
+      ],
+      "texte": "Réponds juste avec son numéro 👇",
+      "action": "Abonne-toi : demain, 3 nouveaux animaux"
+    }
+  ],
+  "logo": "faune_extreme/logo.svg",
+  "style": {
+    "fond": "#0E2A1F",
+    "accent": "#FF7A1A",
+    "texte": "#F3EBDD",
+    "texte_doux": "#A9BFB2"
+  },
+  "accroche": {
+    "photo": "faune_extreme/photos/mangouste.jpg",
+    "cadrage": "center 30%",
+    "texte": "Ce petit carnivore se moque du venin de cobra",
+    "suite": "Et ce n'est pas le plus fou… →"
+  }
+}

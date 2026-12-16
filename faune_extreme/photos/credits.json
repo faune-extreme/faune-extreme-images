@@ -1178,5 +1178,26 @@
   "attribution": "no rights reserved",
   "licence": "CC0",
   "credit": "Photo : no rights reserved / iNaturalist (CC0)"
+ },
+ "oie_tete_barree": {
+  "taxon": "Anser indicus",
+  "observation": "https://www.inaturalist.org/observations/132397402",
+  "attribution": "(c) rober025, some rights reserved (CC BY)",
+  "licence": "CC BY",
+  "credit": "Photo : rober025 / iNaturalist (CC BY)"
+ },
+ "mangouste": {
+  "taxon": "Herpestes ichneumon",
+  "observation": "https://www.inaturalist.org/observations/194440770",
+  "attribution": "(c) Paulo Martins, some rights reserved (CC BY-SA)",
+  "licence": "CC BY-SA",
+  "credit": "Photo : Paulo Martins / iNaturalist (CC BY-SA)"
+ },
+ "limule": {
+  "taxon": "Limulus polyphemus",
+  "observation": "https://www.inaturalist.org/observations/27591961",
+  "attribution": "(c) Ryan Hearty, some rights reserved (CC BY)",
+  "licence": "CC BY",
+  "credit": "Photo : Ryan Hearty / iNaturalist (CC BY)"
  }
 }
