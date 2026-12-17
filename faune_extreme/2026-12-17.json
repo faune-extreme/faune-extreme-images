@@ -1,0 +1,59 @@
+{
+  "serie": "Le saviez-vous ?",
+  "compte": "@faune.extreme",
+  "slides": [
+    {
+      "type": "cover",
+      "titre": "3 animaux qui « voient » sans leurs yeux",
+      "sous_titre": "Le n°1 sent une goutte tomber dans le noir →"
+    },
+    {
+      "type": "fait",
+      "titre": "L'alligator sent une seule goutte d'eau",
+      "texte": "Sur ses mâchoires, de minuscules bosses sensibles captent les plus infimes vaguelettes. Dans le noir complet, un alligator à demi immergé se tourne vers une seule goutte tombée dans l'eau.",
+      "photo": "faune_extreme/photos/alligator.jpg",
+      "credit": "Photo : iNaturalist (domaine public, CC0)",
+      "cadrage": "center"
+    },
+    {
+      "type": "fait",
+      "titre": "L'aye-aye entend sa proie dans le bois",
+      "texte": "Ce lémurien de Madagascar tapote les branches avec son long doigt et écoute l'écho. Quand il repère la galerie d'une larve, il ronge l'écorce et la cueille du bout du doigt.",
+      "photo": "faune_extreme/photos/aye_aye.jpg",
+      "credit": "Photo : Barry Stewart / iNaturalist (CC BY)",
+      "cadrage": "center"
+    },
+    {
+      "type": "fait",
+      "titre": "Le guacharo vole au sonar",
+      "texte": "Cet oiseau d'Amérique du Sud niche au fond de grottes obscures. Pour s'y repérer, il émet des clics audibles par l'oreille humaine et se guide à l'écho, comme une chauve-souris.",
+      "photo": "faune_extreme/photos/guacharo.jpg",
+      "credit": "Photo : Aitor / iNaturalist (CC BY)",
+      "cadrage": "center"
+    },
+    {
+      "type": "cta",
+      "titre": "Le plus impressionnant ?",
+      "choix": [
+        "L'alligator",
+        "L'aye-aye",
+        "Le guacharo"
+      ],
+      "texte": "Réponds juste avec son numéro 👇",
+      "action": "Abonne-toi : demain, 3 nouveaux animaux"
+    }
+  ],
+  "logo": "faune_extreme/logo.svg",
+  "style": {
+    "fond": "#0E2A1F",
+    "accent": "#FF7A1A",
+    "texte": "#F3EBDD",
+    "texte_doux": "#A9BFB2"
+  },
+  "accroche": {
+    "photo": "faune_extreme/photos/aye_aye.jpg",
+    "cadrage": "center",
+    "texte": "Il tapote l'arbre… et entend sa proie",
+    "suite": "Et ce n'est pas le plus fou… →"
+  }
+}

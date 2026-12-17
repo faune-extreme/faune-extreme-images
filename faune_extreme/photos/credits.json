@@ -1199,5 +1199,26 @@
   "attribution": "(c) Ryan Hearty, some rights reserved (CC BY)",
   "licence": "CC BY",
   "credit": "Photo : Ryan Hearty / iNaturalist (CC BY)"
+ },
+ "alligator": {
+  "taxon": "Alligator mississippiensis",
+  "observation": "https://www.inaturalist.org/observations/70017326",
+  "attribution": "no rights reserved",
+  "licence": "CC0",
+  "credit": "Photo : no rights reserved / iNaturalist (CC0)"
+ },
+ "aye_aye": {
+  "taxon": "Daubentonia madagascariensis",
+  "observation": "https://www.inaturalist.org/observations/360985484",
+  "attribution": "(c) Barry Stewart, some rights reserved (CC BY)",
+  "licence": "CC BY",
+  "credit": "Photo : Barry Stewart / iNaturalist (CC BY)"
+ },
+ "guacharo": {
+  "taxon": "Steatornis caripensis",
+  "observation": "https://www.inaturalist.org/observations/188400371",
+  "attribution": "(c) Aitor, some rights reserved (CC BY)",
+  "licence": "CC BY",
+  "credit": "Photo : Aitor / iNaturalist (CC BY)"
  }
 }
