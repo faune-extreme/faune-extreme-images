@@ -1220,5 +1220,26 @@
   "attribution": "(c) Aitor, some rights reserved (CC BY)",
   "licence": "CC BY",
   "credit": "Photo : Aitor / iNaturalist (CC BY)"
+ },
+ "jaguar": {
+  "taxon": "Panthera onca",
+  "observation": "https://www.inaturalist.org/observations/144990093",
+  "attribution": "(c) Thomas Galewski, some rights reserved (CC BY)",
+  "licence": "CC BY",
+  "credit": "Photo : Thomas Galewski / iNaturalist (CC BY)"
+ },
+ "patelle": {
+  "taxon": "Patella vulgata",
+  "observation": "https://www.inaturalist.org/observations/146287226",
+  "attribution": "(c) Jamie O'Neill, some rights reserved (CC BY)",
+  "licence": "CC BY",
+  "credit": "Photo : Jamie O'Neill / iNaturalist (CC BY)"
+ },
+ "acarien_oribate": {
+  "taxon": "Steganacarus magnus",
+  "observation": "https://www.inaturalist.org/observations/222606263",
+  "attribution": "(c) Frank Ashwood, some rights reserved (CC BY)",
+  "licence": "CC BY",
+  "credit": "Photo : Frank Ashwood / iNaturalist (CC BY) – Steganacarus magnus"
  }
 }
