@@ -1,0 +1,59 @@
+{
+  "serie": "Le saviez-vous ?",
+  "compte": "@faune.extreme",
+  "slides": [
+    {
+      "type": "cover",
+      "titre": "3 animaux aux yeux hors du commun",
+      "sous_titre": "Le n°1 voit dans l'air et sous l'eau →"
+    },
+    {
+      "type": "fait",
+      "titre": "L'anableps voit dans l'air et sous l'eau",
+      "texte": "Ses deux yeux sont coupés en deux, avec deux pupilles chacun. Nageant à fleur d'eau, ce poisson d'Amérique du Sud guette les oiseaux au-dessus et ses proies en dessous, en même temps.",
+      "photo": "faune_extreme/photos/anableps.jpg",
+      "credit": "Photo : Mario Barroso / iNaturalist (CC BY) – Anableps microlepis",
+      "cadrage": "center"
+    },
+    {
+      "type": "fait",
+      "titre": "L'araignée sauteuse mesure les distances au flou",
+      "texte": "Elle a 8 yeux. Ses deux grands yeux frontaux ont une rétine à plusieurs étages : en comparant une image nette et une image floue, elle calcule la distance exacte de son saut.",
+      "photo": "faune_extreme/photos/araignee_sauteuse.jpg",
+      "credit": "Photo : no rights reserved / iNaturalist (CC0)",
+      "cadrage": "center"
+    },
+    {
+      "type": "fait",
+      "titre": "La chèvre voit presque tout autour d'elle",
+      "texte": "Ses pupilles rectangulaires horizontales lui offrent une vue panoramique pour repérer les prédateurs. Quand elle baisse la tête pour brouter, ses yeux pivotent de 50° ou plus pour rester alignés avec le sol.",
+      "photo": "faune_extreme/photos/chevre.jpg",
+      "credit": "Photo : Donsky / iNaturalist (CC BY)",
+      "cadrage": "45% center"
+    },
+    {
+      "type": "cta",
+      "titre": "Le plus impressionnant ?",
+      "choix": [
+        "L'anableps",
+        "L'araignée sauteuse",
+        "La chèvre"
+      ],
+      "texte": "Réponds juste avec son numéro 👇",
+      "action": "Abonne-toi : demain, 3 nouveaux animaux"
+    }
+  ],
+  "logo": "faune_extreme/logo.svg",
+  "style": {
+    "fond": "#0E2A1F",
+    "accent": "#FF7A1A",
+    "texte": "#F3EBDD",
+    "texte_doux": "#A9BFB2"
+  },
+  "accroche": {
+    "photo": "faune_extreme/photos/anableps.jpg",
+    "cadrage": "center 30%",
+    "texte": "Ce poisson voit sous l'eau et dans l'air",
+    "suite": "Et ce n'est pas le plus fou… →"
+  }
+}

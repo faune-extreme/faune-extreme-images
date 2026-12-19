@@ -1241,5 +1241,26 @@
   "attribution": "(c) Frank Ashwood, some rights reserved (CC BY)",
   "licence": "CC BY",
   "credit": "Photo : Frank Ashwood / iNaturalist (CC BY) – Steganacarus magnus"
+ },
+ "chevre": {
+  "taxon": "Capra hircus",
+  "observation": "https://www.inaturalist.org/observations/405723472",
+  "attribution": "(c) Donsky, some rights reserved (CC BY)",
+  "licence": "CC BY",
+  "credit": "Photo : Donsky / iNaturalist (CC BY)"
+ },
+ "araignee_sauteuse": {
+  "taxon": "Phidippus audax",
+  "observation": "https://www.inaturalist.org/observations/355781259",
+  "attribution": "no rights reserved",
+  "licence": "CC0",
+  "credit": "Photo : no rights reserved / iNaturalist (CC0)"
+ },
+ "anableps": {
+  "taxon": "Anableps microlepis",
+  "observation": "https://www.inaturalist.org/observations/55551949",
+  "attribution": "(c) Mario Barroso, some rights reserved (CC BY)",
+  "licence": "CC BY",
+  "credit": "Photo : Mario Barroso / iNaturalist (CC BY) – Anableps microlepis"
  }
 }
