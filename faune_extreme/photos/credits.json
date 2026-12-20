@@ -1262,5 +1262,26 @@
   "attribution": "(c) Mario Barroso, some rights reserved (CC BY)",
   "licence": "CC BY",
   "credit": "Photo : Mario Barroso / iNaturalist (CC BY) – Anableps microlepis"
+ },
+ "lion": {
+  "taxon": "Panthera leo melanochaita",
+  "observation": "https://www.inaturalist.org/observations/173202924",
+  "attribution": "(c) David Knox, some rights reserved (CC BY-SA)",
+  "licence": "CC BY-SA",
+  "credit": "Photo : David Knox / iNaturalist (CC BY-SA) – Panthera leo melanochaita"
+ },
+ "cotinga_blanc": {
+  "taxon": "Procnias albus",
+  "observation": "https://www.inaturalist.org/observations/339452391",
+  "attribution": "no rights reserved",
+  "licence": "CC0",
+  "credit": "Photo : no rights reserved / iNaturalist (CC0)"
+ },
+ "micronecte": {
+  "taxon": "Micronecta scholtzi",
+  "observation": "https://www.inaturalist.org/observations/242061360",
+  "attribution": "(c) Tommy Andriollo, some rights reserved (CC BY)",
+  "licence": "CC BY",
+  "credit": "Photo : Tommy Andriollo / iNaturalist (CC BY)"
  }
 }

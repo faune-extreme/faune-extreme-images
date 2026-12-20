@@ -1,0 +1,59 @@
+{
+  "serie": "Le saviez-vous ?",
+  "compte": "@faune.extreme",
+  "slides": [
+    {
+      "type": "cover",
+      "titre": "3 animaux à la voix la plus puissante",
+      "sous_titre": "Le n°1 s'entend à 8 km →"
+    },
+    {
+      "type": "fait",
+      "titre": "Le rugissement du lion porte à 8 km",
+      "texte": "Grâce à ses cordes vocales épaisses et carrées, le lion rugit si fort qu'on pourrait l'entendre jusqu'à 8 km à la ronde. Le message est clair : ce territoire est à moi.",
+      "photo": "faune_extreme/photos/lion.jpg",
+      "credit": "Photo : David Knox / iNaturalist (CC BY-SA) – Panthera leo melanochaita",
+      "cadrage": "center 35%"
+    },
+    {
+      "type": "fait",
+      "titre": "Le cotinga blanc hurle à 125 décibels",
+      "texte": "Cet oiseau d'Amazonie pousse l'un des cris les plus puissants jamais mesurés chez un oiseau : 125 dB, plus qu'un marteau-piqueur. Et le mâle le lance… en pleine face de la femelle !",
+      "photo": "faune_extreme/photos/cotinga_blanc.jpg",
+      "credit": "Photo : no rights reserved / iNaturalist (CC0)",
+      "cadrage": "center"
+    },
+    {
+      "type": "fait",
+      "titre": "Cet insecte de 2 mm chante à 99 décibels",
+      "texte": "Sous l'eau, le mâle micronecte chante en frottant son pénis contre son abdomen, si fort qu'on l'entend depuis la berge. Rapporté à sa taille, ce serait l'animal le plus bruyant du monde.",
+      "photo": "faune_extreme/photos/micronecte.jpg",
+      "credit": "Photo : Tommy Andriollo / iNaturalist (CC BY)",
+      "cadrage": "center 15%"
+    },
+    {
+      "type": "cta",
+      "titre": "Le plus impressionnant ?",
+      "choix": [
+        "Le lion",
+        "Le cotinga blanc",
+        "La micronecte"
+      ],
+      "texte": "Réponds juste avec son numéro 👇",
+      "action": "Abonne-toi : demain, 3 nouveaux animaux"
+    }
+  ],
+  "logo": "faune_extreme/logo.svg",
+  "style": {
+    "fond": "#0E2A1F",
+    "accent": "#FF7A1A",
+    "texte": "#F3EBDD",
+    "texte_doux": "#A9BFB2"
+  },
+  "accroche": {
+    "photo": "faune_extreme/photos/cotinga_blanc.jpg",
+    "cadrage": "center",
+    "texte": "Cet oiseau hurle à 125 décibels",
+    "suite": "Et ce n'est pas le plus fou… →"
+  }
+}
