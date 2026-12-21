@@ -1,0 +1,59 @@
+{
+  "serie": "Le saviez-vous ?",
+  "compte": "@faune.extreme",
+  "slides": [
+    {
+      "type": "cover",
+      "titre": "3 animaux aux naissances les plus folles",
+      "sous_titre": "Le n°3 sort du dos de sa mère →"
+    },
+    {
+      "type": "fait",
+      "titre": "Le bébé panda pèse à peine 100 grammes",
+      "texte": "À la naissance, le petit panda géant est rose, aveugle et pèse autour de 100 g, soit environ 900 fois moins que sa mère. L'un des bébés les plus minuscules des mammifères.",
+      "photo": "faune_extreme/photos/panda.jpg",
+      "credit": "Photo : Jay Pruett / iNaturalist (CC BY)",
+      "cadrage": "center 30%"
+    },
+    {
+      "type": "fait",
+      "titre": "Ce requin dévore ses frères avant de naître",
+      "texte": "Chez le requin-taureau, le premier embryon éclos dans chacun des deux utérus de sa mère dévore les autres œufs et embryons. Résultat : seuls deux petits naissent, déjà longs d'environ 1 mètre.",
+      "photo": "faune_extreme/photos/requin_taureau.jpg",
+      "credit": "Photo : no rights reserved / iNaturalist (CC0)",
+      "cadrage": "center"
+    },
+    {
+      "type": "fait",
+      "titre": "Ses petits sortent de son dos",
+      "texte": "Chez le pipa du Suriname, les œufs s'enfoncent dans la peau du dos de la mère. Trois à quatre mois plus tard, jusqu'à une centaine de petits crapauds complets en sortent.",
+      "photo": "faune_extreme/photos/pipa.jpg",
+      "credit": "Photo : Rafael Bernhard / iNaturalist (CC BY)",
+      "cadrage": "center"
+    },
+    {
+      "type": "cta",
+      "titre": "Le plus impressionnant ?",
+      "choix": [
+        "Le panda géant",
+        "Le requin-taureau",
+        "Le pipa du Suriname"
+      ],
+      "texte": "Réponds juste avec son numéro 👇",
+      "action": "Abonne-toi : demain, 3 nouveaux animaux"
+    }
+  ],
+  "logo": "faune_extreme/logo.svg",
+  "style": {
+    "fond": "#0E2A1F",
+    "accent": "#FF7A1A",
+    "texte": "#F3EBDD",
+    "texte_doux": "#A9BFB2"
+  },
+  "accroche": {
+    "photo": "faune_extreme/photos/requin_taureau.jpg",
+    "cadrage": "22% center",
+    "texte": "Avant de naître, ce requin dévore ses frères",
+    "suite": "Et ce n'est pas le plus fou… →"
+  }
+}

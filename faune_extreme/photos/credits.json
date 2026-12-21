@@ -1283,5 +1283,38 @@
   "attribution": "(c) Tommy Andriollo, some rights reserved (CC BY)",
   "licence": "CC BY",
   "credit": "Photo : Tommy Andriollo / iNaturalist (CC BY)"
+ },
+ "panda": {
+  "taxon": "Ailuropoda melanoleuca",
+  "observation": "https://www.inaturalist.org/observations/197106175",
+  "attribution": "(c) Jay Pruett, some rights reserved (CC BY)",
+  "licence": "CC BY",
+  "credit": "Photo : Jay Pruett / iNaturalist (CC BY)",
+  "taille": [
+   1024,
+   678
+  ]
+ },
+ "requin_taureau": {
+  "taxon": "Carcharias taurus",
+  "observation": "https://www.inaturalist.org/observations/286952737",
+  "attribution": "no rights reserved",
+  "licence": "CC0",
+  "credit": "Photo : no rights reserved / iNaturalist (CC0)",
+  "taille": [
+   1024,
+   765
+  ]
+ },
+ "pipa": {
+  "taxon": "Pipa pipa",
+  "observation": "https://www.inaturalist.org/observations/36865996",
+  "attribution": "(c) Rafael Bernhard, some rights reserved (CC BY)",
+  "licence": "CC BY",
+  "credit": "Photo : Rafael Bernhard / iNaturalist (CC BY)",
+  "taille": [
+   1024,
+   686
+  ]
  }
 }
