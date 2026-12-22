@@ -1,0 +1,59 @@
+{
+  "serie": "Le saviez-vous ?",
+  "compte": "@faune.extreme",
+  "slides": [
+    {
+      "type": "cover",
+      "titre": "3 animaux aux sens vraiment bizarres",
+      "sous_titre": "Le n°3 goûte avec ses pieds →"
+    },
+    {
+      "type": "fait",
+      "titre": "Le fennec entend ses proies sous le sable",
+      "texte": "Ses oreilles peuvent atteindre 15 cm, pour un corps d'à peine 40 cm. De vraies antennes pour entendre insectes et petits rongeurs bouger sous le sable… puis creuser pile au bon endroit.",
+      "photo": "faune_extreme/photos/fennec.jpg",
+      "credit": "Photo : Horatiu Stefanie / iNaturalist (CC BY)",
+      "cadrage": "center 40%"
+    },
+    {
+      "type": "fait",
+      "titre": "La raie « sent » l'électricité",
+      "texte": "Sous sa tête, des centaines de pores captent les infimes courants électriques produits par les muscles de ses proies. Même enfoui dans le sable, un crabe ou un coquillage ne lui échappe pas.",
+      "photo": "faune_extreme/photos/pastenague.jpg",
+      "credit": "Photo : shahar chaikin / iNaturalist (CC BY)",
+      "cadrage": "center"
+    },
+    {
+      "type": "fait",
+      "titre": "Le vulcain goûte avec ses pattes",
+      "texte": "Dès que ce papillon se pose sur une fleur ou un fruit, ses pattes « goûtent » le sucre. Ses capteurs seraient jusqu'à 200 fois plus sensibles que notre langue.",
+      "photo": "faune_extreme/photos/vulcain.jpg",
+      "credit": "Photo : Shirley Zundell / iNaturalist (CC BY)",
+      "cadrage": "center 35%"
+    },
+    {
+      "type": "cta",
+      "titre": "Le plus impressionnant ?",
+      "choix": [
+        "Le fennec",
+        "La raie pastenague",
+        "Le vulcain"
+      ],
+      "texte": "Réponds juste avec son numéro 👇",
+      "action": "Abonne-toi : demain, 3 nouveaux animaux"
+    }
+  ],
+  "logo": "faune_extreme/logo.svg",
+  "style": {
+    "fond": "#0E2A1F",
+    "accent": "#FF7A1A",
+    "texte": "#F3EBDD",
+    "texte_doux": "#A9BFB2"
+  },
+  "accroche": {
+    "photo": "faune_extreme/photos/vulcain.jpg",
+    "cadrage": "center 20%",
+    "texte": "Ce papillon goûte le sucre avec ses pieds",
+    "suite": "Et ce n'est pas le plus fou… →"
+  }
+}

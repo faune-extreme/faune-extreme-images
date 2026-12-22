@@ -1316,5 +1316,26 @@
    1024,
    686
   ]
+ },
+ "fennec": {
+  "taxon": "Vulpes zerda",
+  "observation": "https://www.inaturalist.org/observations/338456579",
+  "attribution": "(c) Horatiu Stefanie, some rights reserved (CC BY)",
+  "licence": "CC BY",
+  "credit": "Photo : Horatiu Stefanie / iNaturalist (CC BY)"
+ },
+ "pastenague": {
+  "taxon": "Dasyatis pastinaca",
+  "observation": "https://www.inaturalist.org/observations/139567869",
+  "attribution": "(c) shahar chaikin, some rights reserved (CC BY)",
+  "licence": "CC BY",
+  "credit": "Photo : shahar chaikin / iNaturalist (CC BY)"
+ },
+ "vulcain": {
+  "taxon": "Vanessa atalanta",
+  "observation": "https://www.inaturalist.org/observations/213128873",
+  "attribution": "(c) Shirley Zundell, some rights reserved (CC BY)",
+  "licence": "CC BY",
+  "credit": "Photo : Shirley Zundell / iNaturalist (CC BY)"
  }
 }

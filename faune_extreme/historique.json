@@ -472,6 +472,14 @@
         "requin-taureau (Carcharias taurus)",
         "pipa du Suriname (Pipa pipa)"
       ]
+    },
+    {
+      "date": "2026-12-22",
+      "animaux": [
+        "fennec (Vulpes zerda)",
+        "raie pastenague (Dasyatis pastinaca)",
+        "vulcain (Vanessa atalanta)"
+      ]
     }
   ],
   "reserve": []
