@@ -1,0 +1,59 @@
+{
+  "serie": "Le saviez-vous ?",
+  "compte": "@faune.extreme",
+  "slides": [
+    {
+      "type": "cover",
+      "titre": "3 animaux qui se moquent de l'hiver",
+      "sous_titre": "Le n°3 survit à −76 °C →"
+    },
+    {
+      "type": "fait",
+      "titre": "La panthère des neiges a une écharpe intégrée",
+      "texte": "Sa queue épaisse mesure jusqu'à 1 mètre, presque autant que son corps. Au repos, elle s'y enroule comme dans une couverture, et son large nez réchauffe l'air glacé avant ses poumons.",
+      "photo": "faune_extreme/photos/panthere_des_neiges.jpg",
+      "credit": "Photo : Luca Napelo / iNaturalist (CC BY)",
+      "cadrage": "center 30%"
+    },
+    {
+      "type": "fait",
+      "titre": "Le spermophile arctique hiberne à −3 °C",
+      "texte": "Un record chez les mammifères : pendant son hibernation, qui peut durer jusqu'à 9 mois, son corps descend à −2,9 °C sans geler. Toutes les quelques semaines, il se réveille pour se réchauffer.",
+      "photo": "faune_extreme/photos/spermophile_arctique.jpg",
+      "credit": "Photo : Matt Muir / iNaturalist (CC BY)",
+      "cadrage": "center 45%"
+    },
+    {
+      "type": "fait",
+      "titre": "Ce scarabée d'Alaska résiste à −76 °C",
+      "texte": "Upis ceramboides fabrique un antigel unique, mélange de sucre et de graisse. En laboratoire, il aurait survécu à environ −76 °C, bien plus froid que les pires hivers d'Alaska.",
+      "photo": "faune_extreme/photos/upis.jpg",
+      "credit": "Photo : Evgenii Iaitskii / iNaturalist (CC BY)",
+      "cadrage": "center"
+    },
+    {
+      "type": "cta",
+      "titre": "Le plus impressionnant ?",
+      "choix": [
+        "La panthère des neiges",
+        "Le spermophile arctique",
+        "Le scarabée d'Alaska"
+      ],
+      "texte": "Réponds juste avec son numéro 👇",
+      "action": "Abonne-toi : demain, 3 nouveaux animaux"
+    }
+  ],
+  "accroche": {
+    "photo": "faune_extreme/photos/spermophile_arctique.jpg",
+    "cadrage": "38% 40%",
+    "texte": "Cet écureuil hiberne avec le corps sous zéro",
+    "suite": "Et ce n'est pas le plus fou… →"
+  },
+  "logo": "faune_extreme/logo.svg",
+  "style": {
+    "fond": "#0E2A1F",
+    "accent": "#FF7A1A",
+    "texte": "#F3EBDD",
+    "texte_doux": "#A9BFB2"
+  }
+}

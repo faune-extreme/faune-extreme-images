@@ -1337,5 +1337,26 @@
   "attribution": "(c) Shirley Zundell, some rights reserved (CC BY)",
   "licence": "CC BY",
   "credit": "Photo : Shirley Zundell / iNaturalist (CC BY)"
+ },
+ "panthere_des_neiges": {
+  "taxon": "Panthera uncia",
+  "observation": "https://www.inaturalist.org/observations/421450664",
+  "attribution": "(c) Luca Napelo, some rights reserved (CC BY)",
+  "licence": "CC BY",
+  "credit": "Photo : Luca Napelo / iNaturalist (CC BY)"
+ },
+ "spermophile_arctique": {
+  "taxon": "Urocitellus parryii",
+  "observation": "https://www.inaturalist.org/observations/32815781",
+  "attribution": "(c) Matt Muir, some rights reserved (CC BY)",
+  "licence": "CC BY",
+  "credit": "Photo : Matt Muir / iNaturalist (CC BY)"
+ },
+ "upis": {
+  "taxon": "Upis ceramboides",
+  "observation": "https://www.inaturalist.org/observations/100256489",
+  "attribution": "(c) Evgenii Iaitskii, some rights reserved (CC BY)",
+  "licence": "CC BY",
+  "credit": "Photo : Evgenii Iaitskii / iNaturalist (CC BY)"
  }
 }
