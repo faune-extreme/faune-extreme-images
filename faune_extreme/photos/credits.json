@@ -1358,5 +1358,33 @@
   "attribution": "(c) Evgenii Iaitskii, some rights reserved (CC BY)",
   "licence": "CC BY",
   "credit": "Photo : Evgenii Iaitskii / iNaturalist (CC BY)"
+ },
+ "martin_pecheur": {
+  "taxon": "Alcedo atthis",
+  "observation": "https://www.inaturalist.org/observations/98375354",
+  "attribution": "(c) Alexis Lours, some rights reserved (CC BY)",
+  "licence": "CC BY",
+  "credit": "Photo : Alexis Lours / iNaturalist (CC BY)"
+ },
+ "jardinier_satine": {
+  "taxon": "Ptilonorhynchus violaceus",
+  "observation": "https://www.inaturalist.org/observations/190053471",
+  "attribution": "(c) pimelea, some rights reserved (CC BY)",
+  "licence": "CC BY",
+  "credit": "Photo : pimelea / iNaturalist (CC BY)"
+ },
+ "pisaure": {
+  "taxon": "Pisaura mirabilis",
+  "observation": "https://www.inaturalist.org/observations/18552019",
+  "attribution": "(c) Анатолий Озерной /Anatoly Ozernoy, some rights reserved (CC BY-SA)",
+  "licence": "CC BY-SA",
+  "credit": "Photo : Анатолий Озерной /Anatoly Ozernoy / iNaturalist (CC BY-SA)"
+ },
+ "pisaure_gros": {
+  "taxon": "Pisaura mirabilis",
+  "observation": "https://www.inaturalist.org/observations/148504961",
+  "attribution": "(c) Alexis Tinker-Tsavalas, some rights reserved (CC BY)",
+  "licence": "CC BY",
+  "credit": "Photo : Alexis Tinker-Tsavalas / iNaturalist (CC BY)"
  }
 }

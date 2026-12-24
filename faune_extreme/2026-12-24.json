@@ -1,0 +1,59 @@
+{
+  "serie": "Le saviez-vous ?",
+  "compte": "@faune.extreme",
+  "slides": [
+    {
+      "type": "cover",
+      "titre": "3 animaux qui offrent des cadeaux",
+      "sous_titre": "Le n°3 offre parfois un paquet vide →"
+    },
+    {
+      "type": "fait",
+      "titre": "Le martin-pêcheur séduit avec un poisson",
+      "texte": "Au printemps, le mâle pêche un poisson et l'offre à la femelle. Elle le réclame en imitant un oisillon affamé. Sitôt le cadeau avalé, le couple s'accouple.",
+      "photo": "faune_extreme/photos/martin_pecheur.jpg",
+      "credit": "Photo : Alexis Lours / iNaturalist (CC BY)",
+      "cadrage": "center"
+    },
+    {
+      "type": "fait",
+      "titre": "Le jardinier satiné décore tout en bleu",
+      "texte": "Ce mâle australien bâtit une tonnelle de brindilles et l'orne d'objets bleus : plumes, fleurs, bouchons, capuchons de stylo. Il vole même les plus beaux chez ses rivaux.",
+      "photo": "faune_extreme/photos/jardinier_satine.jpg",
+      "credit": "Photo : pimelea / iNaturalist (CC BY)",
+      "cadrage": "center 10%"
+    },
+    {
+      "type": "fait",
+      "titre": "Cette araignée emballe ses cadeaux",
+      "texte": "Le mâle de la pisaure admirable offre un insecte emballé dans sa soie. Dans la nature, près de 4 paquets sur 10 seraient vides. Et si la femelle s'éloigne, il fait le mort.",
+      "photo": "faune_extreme/photos/pisaure.jpg",
+      "credit": "Photo : Анатолий Озерной /Anatoly Ozernoy / iNaturalist (CC BY-SA)",
+      "cadrage": "center"
+    },
+    {
+      "type": "cta",
+      "titre": "Le plus impressionnant ?",
+      "choix": [
+        "Le martin-pêcheur",
+        "Le jardinier satiné",
+        "La pisaure admirable"
+      ],
+      "texte": "Réponds juste avec son numéro 👇",
+      "action": "Abonne-toi : demain, 3 nouveaux animaux"
+    }
+  ],
+  "accroche": {
+    "photo": "faune_extreme/photos/pisaure_gros.jpg",
+    "cadrage": "center 20%",
+    "texte": "Cette araignée offre des cadeaux… parfois vides",
+    "suite": "Et ce n'est pas le plus fou… →"
+  },
+  "logo": "faune_extreme/logo.svg",
+  "style": {
+    "fond": "#0E2A1F",
+    "accent": "#FF7A1A",
+    "texte": "#F3EBDD",
+    "texte_doux": "#A9BFB2"
+  }
+}
