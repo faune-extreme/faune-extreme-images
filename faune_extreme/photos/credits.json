@@ -1386,5 +1386,26 @@
   "attribution": "(c) Alexis Tinker-Tsavalas, some rights reserved (CC BY)",
   "licence": "CC BY",
   "credit": "Photo : Alexis Tinker-Tsavalas / iNaturalist (CC BY)"
+ },
+ "requin_baleine": {
+  "taxon": "Rhincodon typus",
+  "observation": "https://www.inaturalist.org/observations/66422154",
+  "attribution": "(c) Franca Wermuth, some rights reserved (CC BY-SA)",
+  "licence": "CC BY-SA",
+  "credit": "Photo : Franca Wermuth / iNaturalist (CC BY-SA)"
+ },
+ "mouton": {
+  "taxon": "Ovis aries",
+  "observation": "https://www.inaturalist.org/observations/346767255",
+  "attribution": "(c) Christopher Stephens, some rights reserved (CC BY-SA)",
+  "licence": "CC BY-SA",
+  "credit": "Photo : Christopher Stephens / iNaturalist (CC BY-SA)"
+ },
+ "papillon_xuthus": {
+  "taxon": "Papilio xuthus",
+  "observation": "http://www.inaturalist.org/observations/1901619",
+  "attribution": "(c) harum.koh, some rights reserved (CC BY-SA)",
+  "licence": "CC BY-SA",
+  "credit": "Photo : harum.koh / iNaturalist (CC BY-SA)"
  }
 }

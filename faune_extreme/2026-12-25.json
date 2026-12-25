@@ -1,0 +1,59 @@
+{
+  "serie": "Le saviez-vous ?",
+  "compte": "@faune.extreme",
+  "slides": [
+    {
+      "type": "cover",
+      "titre": "3 animaux qui voient vraiment autrement",
+      "sous_titre": "Le n°1 a des dents sur les yeux →"
+    },
+    {
+      "type": "fait",
+      "titre": "Le requin-baleine a des dents sur les yeux",
+      "texte": "Plus de 3 000 minuscules « denticules », cousins des écailles de sa peau, protègent chaque œil. Et le plus grand poisson du monde peut aussi rentrer ses yeux dans leurs orbites.",
+      "photo": "faune_extreme/photos/requin_baleine.jpg",
+      "credit": "Photo : Franca Wermuth / iNaturalist (CC BY-SA)",
+      "cadrage": "center"
+    },
+    {
+      "type": "fait",
+      "titre": "Le mouton n'oublie pas un visage",
+      "texte": "Selon une étude de Cambridge, un mouton reconnaît jusqu'à 50 visages de congénères, même de profil, et s'en souvient pendant 2 ans. Il sait aussi reconnaître des humains.",
+      "photo": "faune_extreme/photos/mouton.jpg",
+      "credit": "Photo : Christopher Stephens / iNaturalist (CC BY-SA)",
+      "cadrage": "center"
+    },
+    {
+      "type": "fait",
+      "titre": "Ce papillon « voit » avec son sexe",
+      "texte": "Ce porte-queue d'Asie a des cellules sensibles à la lumière sur ses organes génitaux. Le mâle s'en sert pour s'accoupler dos à dos, la femelle pour bien placer ses œufs.",
+      "photo": "faune_extreme/photos/papillon_xuthus.jpg",
+      "credit": "Photo : harum.koh / iNaturalist (CC BY-SA)",
+      "cadrage": "center"
+    },
+    {
+      "type": "cta",
+      "titre": "Le plus impressionnant ?",
+      "choix": [
+        "Le requin-baleine",
+        "Le mouton",
+        "Le porte-queue d'Asie"
+      ],
+      "texte": "Réponds juste avec son numéro 👇",
+      "action": "Abonne-toi : demain, 3 nouveaux animaux"
+    }
+  ],
+  "accroche": {
+    "photo": "faune_extreme/photos/requin_baleine.jpg",
+    "cadrage": "28% center",
+    "texte": "Ce requin géant a les yeux couverts de dents",
+    "suite": "Et ce n'est pas le plus fou… →"
+  },
+  "logo": "faune_extreme/logo.svg",
+  "style": {
+    "fond": "#0E2A1F",
+    "accent": "#FF7A1A",
+    "texte": "#F3EBDD",
+    "texte_doux": "#A9BFB2"
+  }
+}
