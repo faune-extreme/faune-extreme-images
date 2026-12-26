@@ -504,6 +504,14 @@
         "mouton (Ovis aries)",
         "porte-queue d'Asie (Papilio xuthus)"
       ]
+    },
+    {
+      "date": "2026-12-26",
+      "animaux": [
+        "cochon (Sus scrofa domesticus)",
+        "grand corbeau (Corvus corax, photo C. c. principalis)",
+        "baleine à bosse (Megaptera novaeangliae)"
+      ]
     }
   ],
   "reserve": []

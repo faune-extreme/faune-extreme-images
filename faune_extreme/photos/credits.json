@@ -1407,5 +1407,26 @@
   "attribution": "(c) harum.koh, some rights reserved (CC BY-SA)",
   "licence": "CC BY-SA",
   "credit": "Photo : harum.koh / iNaturalist (CC BY-SA)"
+ },
+ "cochon": {
+  "taxon": "Sus scrofa domesticus",
+  "observation": "https://www.inaturalist.org/taxa/324492",
+  "attribution": "\nSteven Lek, no known copyright restrictions (public domain)",
+  "licence": "domaine public",
+  "credit": "Photo : Steven Lek / iNaturalist (domaine public)"
+ },
+ "grand_corbeau": {
+  "taxon": "Corvus corax principalis",
+  "observation": "https://www.inaturalist.org/observations/340782724",
+  "attribution": "(c) Romain Boisseau, some rights reserved (CC BY-SA)",
+  "licence": "CC BY-SA",
+  "credit": "Photo : Romain Boisseau / iNaturalist (CC BY-SA)"
+ },
+ "baleine_bosse": {
+  "taxon": "Megaptera novaeangliae",
+  "observation": "http://www.inaturalist.org/observations/2306249",
+  "attribution": "(c) Ken-ichi Ueda, some rights reserved (CC BY)",
+  "licence": "CC BY",
+  "credit": "Photo : Ken-ichi Ueda / iNaturalist (CC BY)"
  }
 }

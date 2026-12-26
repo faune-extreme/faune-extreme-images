@@ -1,0 +1,59 @@
+{
+  "serie": "Le saviez-vous ?",
+  "compte": "@faune.extreme",
+  "slides": [
+    {
+      "type": "cover",
+      "titre": "3 animaux bien plus malins qu'on ne le croit",
+      "sous_titre": "Le n°1 joue aux jeux vidéo →"
+    },
+    {
+      "type": "fait",
+      "titre": "Le cochon joue aux jeux vidéo",
+      "texte": "En 2021, des chercheurs américains ont appris à 4 cochons à manier un joystick avec leur groin pour viser des cibles sur un écran. Ils ont compris le lien entre geste et image.",
+      "photo": "faune_extreme/photos/cochon.jpg",
+      "credit": "Photo : Steven Lek / iNaturalist (domaine public)",
+      "cadrage": "center"
+    },
+    {
+      "type": "fait",
+      "titre": "Le grand corbeau prépare l'avenir",
+      "texte": "Selon une étude parue dans Science, des corbeaux ont choisi un outil ou un jeton d'échange qu'ils ne pourraient utiliser que 17 heures plus tard. Une capacité qu'on croyait réservée aux grands singes.",
+      "photo": "faune_extreme/photos/grand_corbeau.jpg",
+      "credit": "Photo : Romain Boisseau / iNaturalist (CC BY-SA)",
+      "cadrage": "center"
+    },
+    {
+      "type": "fait",
+      "titre": "La baleine à bosse lance des tubes",
+      "texte": "Dans une région, tous les mâles chantent le même chant. Un nouveau « tube » né au large de l'Australie se propage d'une population à l'autre jusqu'en Polynésie française, à 6 000 km.",
+      "photo": "faune_extreme/photos/baleine_bosse.jpg",
+      "credit": "Photo : Ken-ichi Ueda / iNaturalist (CC BY)",
+      "cadrage": "center"
+    },
+    {
+      "type": "cta",
+      "titre": "Le plus impressionnant ?",
+      "choix": [
+        "Le cochon",
+        "Le grand corbeau",
+        "La baleine à bosse"
+      ],
+      "texte": "Réponds juste avec son numéro 👇",
+      "action": "Abonne-toi : demain, 3 nouveaux animaux"
+    }
+  ],
+  "accroche": {
+    "photo": "faune_extreme/photos/cochon.jpg",
+    "cadrage": "74% center",
+    "texte": "Ce cochon joue aux jeux vidéo… avec son groin",
+    "suite": "Et ce n'est pas le plus fou… →"
+  },
+  "logo": "faune_extreme/logo.svg",
+  "style": {
+    "fond": "#0E2A1F",
+    "accent": "#FF7A1A",
+    "texte": "#F3EBDD",
+    "texte_doux": "#A9BFB2"
+  }
+}
