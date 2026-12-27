@@ -1,0 +1,59 @@
+{
+  "serie": "Le saviez-vous ?",
+  "compte": "@faune.extreme",
+  "slides": [
+    {
+      "type": "cover",
+      "titre": "3 animaux dotés de super-sens incroyables",
+      "sous_titre": "Le n°1 voit avec ses mains →"
+    },
+    {
+      "type": "fait",
+      "titre": "Le raton laveur voit avec ses mains",
+      "texte": "Ses pattes avant compteraient 4 à 5 fois plus de cellules sensorielles que celles de la plupart des mammifères. Environ 75 % de la zone sensorielle de son cerveau serait dédiée au toucher.",
+      "photo": "faune_extreme/photos/raton_laveur.jpg",
+      "credit": "Photo : Michael D Fox / iNaturalist (CC BY)",
+      "cadrage": "center 30%"
+    },
+    {
+      "type": "fait",
+      "titre": "La langouste a un GPS magnétique",
+      "texte": "Emmenées jusqu'à 37 km de chez elles, privées de repères, des langoustes des Caraïbes ont aussitôt pris la bonne direction. Elles liraient le champ magnétique terrestre comme une carte.",
+      "photo": "faune_extreme/photos/langouste.jpg",
+      "credit": "Photo : Robin White / iNaturalist (CC BY)",
+      "cadrage": "center"
+    },
+    {
+      "type": "fait",
+      "titre": "Cette mouche entend au degré près",
+      "texte": "Ses oreilles ne sont séparées que d'un demi-millimètre, et pourtant la mouche Ormia repère un grillon qui chante à 2 degrés près. Puis elle y dépose ses larves… qui le dévorent.",
+      "photo": "faune_extreme/photos/ormia.jpg",
+      "credit": "Photo : David Rankin / iNaturalist (CC BY)",
+      "cadrage": "center 8%"
+    },
+    {
+      "type": "cta",
+      "titre": "Le plus impressionnant ?",
+      "choix": [
+        "Le raton laveur",
+        "La langouste",
+        "La mouche Ormia"
+      ],
+      "texte": "Réponds juste avec son numéro 👇",
+      "action": "Abonne-toi : demain, 3 nouveaux animaux"
+    }
+  ],
+  "accroche": {
+    "photo": "faune_extreme/photos/ormia.jpg",
+    "cadrage": "center 30%",
+    "texte": "Cette mouche minuscule a une ouïe surhumaine",
+    "suite": "Et ce n'est pas le plus fou… →"
+  },
+  "logo": "faune_extreme/logo.svg",
+  "style": {
+    "fond": "#0E2A1F",
+    "accent": "#FF7A1A",
+    "texte": "#F3EBDD",
+    "texte_doux": "#A9BFB2"
+  }
+}
