@@ -1463,5 +1463,26 @@
   "attribution": "(c) Stephen M., some rights reserved (CC BY-SA)",
   "licence": "CC BY-SA",
   "credit": "Photo : Stephen M. / iNaturalist (CC BY-SA)"
+ },
+ "oursin": {
+  "taxon": "Strongylocentrotus purpuratus",
+  "observation": "https://www.inaturalist.org/observations/372049306",
+  "attribution": "(c) Peter Abrahamsen, some rights reserved (CC BY)",
+  "licence": "CC BY",
+  "credit": "Photo : Peter Abrahamsen / iNaturalist (CC BY)"
+ },
+ "becasse": {
+  "taxon": "Scolopax rusticola",
+  "observation": "https://www.inaturalist.org/observations/223451195",
+  "attribution": "(c) Guy Babineau, some rights reserved (CC BY)",
+  "licence": "CC BY",
+  "credit": "Photo : Guy Babineau / iNaturalist (CC BY)"
+ },
+ "crocodile_nil": {
+  "taxon": "Crocodylus niloticus",
+  "observation": "https://www.inaturalist.org/observations/341574883",
+  "attribution": "(c) Tony King, some rights reserved (CC BY)",
+  "licence": "CC BY",
+  "credit": "Photo : Tony King / iNaturalist (CC BY)"
  }
 }

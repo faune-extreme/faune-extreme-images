@@ -1,0 +1,59 @@
+{
+  "serie": "Le saviez-vous ?",
+  "compte": "@faune.extreme",
+  "slides": [
+    {
+      "type": "cover",
+      "titre": "3 animaux aux sens dignes de super-héros",
+      "sous_titre": "Le n°1 voit sans avoir d'yeux →"
+    },
+    {
+      "type": "fait",
+      "titre": "L'oursin voit… avec tout son corps",
+      "texte": "Il n'a pas d'yeux, mais ses centaines de petits pieds portent des cellules sensibles à la lumière. Reliés entre eux, ils feraient de son corps entier un grand œil.",
+      "photo": "faune_extreme/photos/oursin.jpg",
+      "credit": "Photo : Peter Abrahamsen / iNaturalist (CC BY)",
+      "cadrage": "center"
+    },
+    {
+      "type": "fait",
+      "titre": "La bécasse voit derrière sa tête",
+      "texte": "Ses gros yeux sont placés si haut et si en arrière du crâne qu'elle voit tout autour d'elle, à 360°, et même au-dessus, sans tourner la tête. Idéal pour repérer un prédateur.",
+      "photo": "faune_extreme/photos/becasse.jpg",
+      "credit": "Photo : Guy Babineau / iNaturalist (CC BY)",
+      "cadrage": "70% center"
+    },
+    {
+      "type": "fait",
+      "titre": "Le crocodile a une mâchoire ultra-sensible",
+      "texte": "Sa peau épaisse cache des milliers de capteurs. Autour des dents, ils seraient jusqu'à 10 fois plus sensibles que le bout de nos doigts : il sent la moindre vaguelette à la surface de l'eau.",
+      "photo": "faune_extreme/photos/crocodile_nil.jpg",
+      "credit": "Photo : Tony King / iNaturalist (CC BY)",
+      "cadrage": "70% center"
+    },
+    {
+      "type": "cta",
+      "titre": "Le plus impressionnant ?",
+      "choix": [
+        "L'oursin",
+        "La bécasse",
+        "Le crocodile du Nil"
+      ],
+      "texte": "Réponds juste avec son numéro 👇",
+      "action": "Abonne-toi : demain, 3 nouveaux animaux"
+    }
+  ],
+  "logo": "faune_extreme/logo.svg",
+  "style": {
+    "fond": "#0E2A1F",
+    "accent": "#FF7A1A",
+    "texte": "#F3EBDD",
+    "texte_doux": "#A9BFB2"
+  },
+  "accroche": {
+    "photo": "faune_extreme/photos/oursin.jpg",
+    "cadrage": "center",
+    "texte": "Il n'a pas d'yeux… mais tout son corps voit",
+    "suite": "Et ce n'est pas le plus fou… →"
+  }
+}
