@@ -1484,5 +1484,26 @@
   "attribution": "(c) Tony King, some rights reserved (CC BY)",
   "licence": "CC BY",
   "credit": "Photo : Tony King / iNaturalist (CC BY)"
+ },
+ "tigre": {
+  "taxon": "Panthera tigris tigris",
+  "observation": "https://www.inaturalist.org/observations/130812220",
+  "attribution": "(c) Morten Ross, some rights reserved (CC BY)",
+  "licence": "CC BY",
+  "credit": "Photo : Morten Ross / iNaturalist (CC BY) – Panthera tigris tigris"
+ },
+ "grenouille_verre": {
+  "taxon": "Hyalinobatrachium fleischmanni",
+  "observation": "https://www.inaturalist.org/observations/239631231",
+  "attribution": "(c) Michelle Monge-Velazquez, some rights reserved (CC BY)",
+  "licence": "CC BY",
+  "credit": "Photo : Michelle Monge-Velazquez / iNaturalist (CC BY)"
+ },
+ "dragon_mer_feuillu": {
+  "taxon": "Phycodurus eques",
+  "observation": "https://www.inaturalist.org/observations/90014679",
+  "attribution": "(c) Jennie Pistevos, some rights reserved (CC BY)",
+  "licence": "CC BY",
+  "credit": "Photo : Jennie Pistevos / iNaturalist (CC BY)"
  }
 }
