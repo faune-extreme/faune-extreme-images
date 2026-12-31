@@ -1,0 +1,59 @@
+{
+  "serie": "Le saviez-vous ?",
+  "compte": "@faune.extreme",
+  "slides": [
+    {
+      "type": "cover",
+      "titre": "3 animaux qui font leur propre feu d'artifice",
+      "sous_titre": "Le n°2 illumine une baie entière →"
+    },
+    {
+      "type": "fait",
+      "titre": "Des milliers de lucioles clignotent ensemble",
+      "texte": "Chaque été, dans les Great Smoky Mountains, aux États-Unis, ces lucioles synchronisent leurs flashs : des milliers d'éclairs simultanés, puis le noir total. Le spectacle est si prisé qu'on tire au sort les visiteurs.",
+      "photo": "faune_extreme/photos/luciole.jpg",
+      "credit": "Photo : Zachary Dankowicz / iNaturalist (CC BY)",
+      "cadrage": "center"
+    },
+    {
+      "type": "fait",
+      "titre": "Ce calmar illumine une baie entière",
+      "texte": "À peine 7 cm, mais couvert d'organes lumineux bleus. Chaque printemps, des millions de calmars lucioles remonteraient dans la baie de Toyama, au Japon, qui se met à scintiller la nuit.",
+      "photo": "faune_extreme/photos/calmar_luciole.jpg",
+      "credit": "Photo : anonyme / iNaturalist (CC0)",
+      "cadrage": "center"
+    },
+    {
+      "type": "fait",
+      "titre": "Le scorpion devient fluo sous les UV",
+      "texte": "Sous une lampe ultraviolette, sa carapace brille d'un vert-bleu éclatant, grâce à des molécules de sa cuticule. Même certains fossiles brillent encore. À quoi ça lui sert ? Les scientifiques débattent toujours.",
+      "photo": "faune_extreme/photos/scorpion.jpg",
+      "credit": "Photo : Bob Miller / iNaturalist (CC BY)",
+      "cadrage": "center"
+    },
+    {
+      "type": "cta",
+      "titre": "Le plus impressionnant ?",
+      "choix": [
+        "La luciole",
+        "Le calmar luciole",
+        "Le scorpion"
+      ],
+      "texte": "Réponds juste avec son numéro 👇",
+      "action": "Abonne-toi : demain, 3 nouveaux animaux"
+    }
+  ],
+  "logo": "faune_extreme/logo.svg",
+  "style": {
+    "fond": "#0E2A1F",
+    "accent": "#FF7A1A",
+    "texte": "#F3EBDD",
+    "texte_doux": "#A9BFB2"
+  },
+  "accroche": {
+    "photo": "faune_extreme/photos/scorpion.jpg",
+    "cadrage": "20% center",
+    "texte": "Éclaire ce scorpion aux UV… il devient fluo",
+    "suite": "Et ce n'est pas le plus fou… →"
+  }
+}
