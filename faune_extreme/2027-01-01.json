@@ -1,0 +1,59 @@
+{
+  "serie": "Le saviez-vous ?",
+  "compte": "@faune.extreme",
+  "slides": [
+    {
+      "type": "cover",
+      "titre": "Nouvel an : 3 animaux qui défient le temps",
+      "sous_titre": "Le n°1 est né en 1499 →"
+    },
+    {
+      "type": "fait",
+      "titre": "Une palourde de 507 ans",
+      "texte": "Pêchée en 2006 au large de l'Islande, « Ming » était née vers 1499, sept ans après le premier voyage de Christophe Colomb. Les scientifiques ont compté les stries de sa coquille, comme les cernes d'un arbre.",
+      "photo": "faune_extreme/photos/palourde.jpg",
+      "credit": "Photo : Jonathan Layman / iNaturalist (CC BY)",
+      "cadrage": "center"
+    },
+    {
+      "type": "fait",
+      "titre": "Un albatros maman à 74 ans",
+      "texte": "Baguée en 1956, « Wisdom » est l'oiseau sauvage le plus âgé connu. Elle a pondu un œuf en 2024, et elle est revenue nicher sur son atoll d'Hawaï en décembre 2026.",
+      "photo": "faune_extreme/photos/albatros_laysan.jpg",
+      "credit": "Photo : anonyme / iNaturalist (CC0)",
+      "cadrage": "center"
+    },
+    {
+      "type": "fait",
+      "titre": "Un reptile papa à 111 ans",
+      "texte": "Henry, un tuatara de Nouvelle-Zélande, aurait eu environ 111 ans quand il est devenu père pour la première fois, en 2009. Son espèce est la dernière d'une lignée vieille de 200 millions d'années.",
+      "photo": "faune_extreme/photos/tuatara.jpg",
+      "credit": "Photo : wild_wind / iNaturalist (CC BY)",
+      "cadrage": "70% center"
+    },
+    {
+      "type": "cta",
+      "titre": "Le plus impressionnant ?",
+      "choix": [
+        "La palourde Ming",
+        "L'albatros Wisdom",
+        "Le tuatara Henry"
+      ],
+      "texte": "Réponds juste avec son numéro 👇",
+      "action": "Abonne-toi : demain, 3 nouveaux animaux"
+    }
+  ],
+  "logo": "faune_extreme/logo.svg",
+  "style": {
+    "fond": "#0E2A1F",
+    "accent": "#FF7A1A",
+    "texte": "#F3EBDD",
+    "texte_doux": "#A9BFB2"
+  },
+  "accroche": {
+    "photo": "faune_extreme/photos/palourde.jpg",
+    "cadrage": "center 35%",
+    "texte": "Cette palourde a vécu plus de cinq siècles",
+    "suite": "Et ce n'est pas le plus fou… →"
+  }
+}
