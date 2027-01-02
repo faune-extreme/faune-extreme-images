@@ -1547,5 +1547,26 @@
   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
   "licence": "CC BY",
   "credit": "Photo : wild_wind / iNaturalist (CC BY)"
+ },
+ "calmar_geant": {
+  "taxon": "Architeuthis dux",
+  "observation": "https://www.inaturalist.org/observations/42917670",
+  "attribution": "(c) Auckland War Memorial Museum, some rights reserved (CC BY)",
+  "licence": "CC BY",
+  "credit": "Photo : Auckland War Memorial Museum / iNaturalist (CC BY)"
+ },
+ "poule": {
+  "taxon": "Gallus gallus domesticus",
+  "observation": "https://www.inaturalist.org/observations/57984002",
+  "attribution": "(c) Sebastian Doak, some rights reserved (CC BY)",
+  "licence": "CC BY",
+  "credit": "Photo : Sebastian Doak / iNaturalist (CC BY)"
+ },
+ "tique": {
+  "taxon": "Ixodes ricinus",
+  "observation": "https://www.inaturalist.org/observations/42978960",
+  "attribution": "(c) George Mitchell, some rights reserved (CC BY)",
+  "licence": "CC BY",
+  "credit": "Photo : George Mitchell / iNaturalist (CC BY)"
  }
 }
